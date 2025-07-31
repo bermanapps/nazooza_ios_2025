@@ -1,0 +1,23 @@
+{
+  "pins" : [
+    {
+      "identity" : "sidemenu",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/jonkykong/SideMenu.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "8bd4fd128923cf5494fa726839af8afe12908ad9"
+      }
+    },
+    {
+      "identity" : "swiftystorekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bizz84/SwiftyStoreKit.git",
+      "state" : {
+        "revision" : "9974acf07b31b6f5bf363d5118dc1bd4fcac6122",
+        "version" : "0.16.1"
+      }
+    }
+  ],
+  "version" : 2
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>112470778024-jedihoniv5r31emle765nbusi2tjg1sc.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.112470778024-jedihoniv5r31emle765nbusi2tjg1sc</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>112470778024-3f7occr5tivkvis7q81d2ekek5gf2t48.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyA6yaXZrt9Sw6P0r_jdx8ZWfj3BAwsrG_s</string>
+	<key>GCM_SENDER_ID</key>
+	<string>112470778024</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>Travel.Nazooza.Deals</string>
+	<key>PROJECT_ID</key>
+	<string>nazooza-e106f</string>
+	<key>STORAGE_BUCKET</key>
+	<string>nazooza-e106f.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:112470778024:ios:3d1401cb25d69fa425a29d</string>
+	<key>DATABASE_URL</key>
+	<string>https://nazooza-e106f.firebaseio.com</string>
+</dict>
+</plist>

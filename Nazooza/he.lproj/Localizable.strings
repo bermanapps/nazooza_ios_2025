@@ -1,0 +1,301 @@
+/* 
+  Localizable.strings
+  Nazooza
+
+  Created by Reuven Berman on 07/05/2020.
+  Copyright © 2020 Nazooza. All rights reserved.
+*/
+
+
+
+
+
+"app_name" = "NaZOOZa";
+"nav_header_title" = "אפליקצית דילים";
+
+"agent_subscription_details" = "המנוי הוא חודשי, מתחדש אוטומטית וניתן להפסיקו בכל עת.\n\nהרשמה כסוכן תאפשר לך להעלות 3 דילים מדי יום.\n\nבהרשמתך כסוכן הינך מאשר את התקנון.";
+"join" = "הצטרף";
+"nav_header_subtitle" = "מקשרת בין אלפי סוכנים\nולקוחות מדי יום";
+"agents" = "סוכנים";
+"email" = "מייל";
+"password" = "סיסמא";
+"create_account" = "צור חשבון";
+"six_character_password" = "הסיסמה חייבת לכלול 6 תווים";
+"no_connection" = "אין חיבור";
+"error" = "שגיאה";
+
+"agent_error_relog_in" = "שגיאת סוכן. אנא נסה שנית";
+"first_pic_first" = "צריך להעלות תמונות לפי הסדר";
+
+
+"new_deal" = "דיל חדש";
+"retry" = "נסה שוב";
+"connection_failed" = "שגיאת תקשורת";
+"agents_personal_details" = "פרטים אישיים";
+"company_name" = "שם עסק (באפליקציה יופיעו 11 תווים)";
+"first_name" = "שם פרטי";
+"family_name" = "שם משפחה";
+"address" = "כתובת";
+"twitter" = "טוויטר";
+"facebook" = "פייסבוק";
+"instagram" = "אינסטגרם";
+"cell_phone" = "מספר סלולרי";
+"landline" = "מספר קווי";
+"save" = "שמור";
+"red_fields_mandidary" = "שדות באדום = חובה";
+
+"agents_home_page" = "סוכנים דף הבית";
+"upload_new_deal" = "העלאת דיל חדש";
+"account_details" = "החשבון שלי";
+"changes_saved" = "פרטים נשמרו";
+"choose_country" = "בחר מדינת יעד";
+"choose_city" = "בחר עיר";
+"price_per_person" = "תקציב לאדם";
+"price" = "מחיר";
+"per_month" = "כל חודש";
+"phone_number_to_display" = "מספר טלפון לפרסום";
+"free_text" = "טקסט חפשי";
+"family_composition" = "הרכב משפחתי";
+"family" = "משפחה";
+"couple" = "זוג";
+"adults_only" = "מבוגרים בלבד";
+"january" = "ינואר";
+"type" = "מקום האירוח";
+"day_of_weak" = "מתי במהלך השבוע";
+"city_tour" = "טיול בעיר";
+"sunbathing" = "בטן גב";
+"midweek" = "אמצע שבוע";
+"weekend" = "סופ״ש";
+"kosher" = "כשר";
+
+"water_attraction" = "אטרקציות מים";
+"upload_successful" = "ההעלאה בוצעה בהצלחה";
+"choose_logo" = "בחר לוגו";
+"sign_out" = "להתנתק";
+"agent_number" = "סוכן מספר";
+"february" = "פברואר";
+"march" = "מרץ";
+"april" = "אפריל";
+"may" = "מאי";
+"june" = "יוני";
+"july" = "יולי";
+"august" = "אוגוסט";
+"september" = "ספטמבר";
+"october" = "אוקטובר";
+"november" = "נובמבר";
+"december" = "דצמבר";
+"filters" = "סינון";
+
+"choose_the_filters_you_want" = "בחר את המסננים הרצויים";
+"choose_picture_1" = "לחץ כאן להעלאת תמונה 1";
+"choose_picture_2" = "לחץ כאן להעלאת תמונה 2";
+"choose_picture_3" = "לחץ כאן להעלאת תמונה 3";
+"no_country_selected" = "לא בחרתם מדינה";
+"read_more" = "קרא עוד";
+"cancel" = "בטל";
+"total_profit" = " הכנסות לסוכנים 1,396,131₪";
+"change_departure_country" = "החלף מדינת מוצא";
+"departure_intro" = "אז לפני שמתחילים לארוז, עליכם לבחור מדינת מוצא, ממנה תצאו לחופשה הבאה שלכם.";
+"no_email" = "האימייל לא קיים במערכת";
+"sign_in" = "היכנס";
+"or" = "או";
+"log_into_account" = "כניסה לחשבון";
+"no_email_entered" = "מייל לא תקין";
+"password_not_correct" = "סיסמא לא תקינה";
+"authertication_failed" = "אימות נכשל";
+"forgot_password" = "שכחתי סיסמא";
+"please_enter_email" = "אנא הכנס את כתובת המייל";
+"email_sent" = "מייל נשלח";
+"missing_fields" = "שדות חסרים";
+"title_activity_user_terms" = "UserTermsActivity";
+"terms_conditions" = "תנאים כלליים";
+"i_accpect_terms_conditions" = "קראתי ואני מאשר/ת את תקנון השימוש";
+"take_me_to_the_deals" = "קחו אותי לדילים";
+"to_continue_check_box" = "בכדי להתקדם נא לסמן את תיבת הסימון בתחתית התקנון";
+"accept" = "אישור";
+"accept_terms" = "אישור התקנון ותנאי שימוש";
+
+"search" = "חיפוש";
+"settings" = "הגדרות";
+"about_us" = "אודות";
+"expiry_date" = "תוקף הדיל";
+"subscribe_to_list" = "נראה שעדיין לא נרשמת! הכנס את המייל להרשם...";
+"send" = "שלח";
+
+"departure_country" = "מדינת מוצא";
+"edit" = "ערוך";
+"please_choose_departure_country" = "מדינת מוצא שלך:";
+"welcome" = "ברוכים הבאים";
+"change" = "שנה";
+"change_departure_country" = "החלף מדינת מוצא";
+"no_expiry_date_entered" = "בחר תוקף";
+"download_app" = "להוריד את האפליקציה";
+"download_app_android" = "הורדה לאנדרואיד";
+"deals" = "דילים";
+"join_as_agent" = "הצטרף כסוכן";
+"change_languague" = "שפה";
+"nazooza_app_text" = "אפליקציית הדילים\nהמובילה בעולם";
+"nazooza_app_text_subtitle" = "מקשרת בין סוכני נסיעות\nומטיילים מכל העולם";
+"nazooza_app_text_short" = "אפליקציית הדילים\nהמקשרת בין סוכני נסיעות\nלמטיילים בכל העולם";
+
+"title_activity_deal" = "DealActivity";
+"phone_too_long" = "מספר טלפון מדי ארוך";
+"share" = "שתף";
+"report" = "דווח";
+"for_months" = "לחודשים: ";
+"total_deals" = "סך דילים";
+"total_interests" = "סך פניות";
+"exceeded_upload_deals_limit" = "חרגת ממספר הדילים שתוכל להעלות היום";
+"agent_area" = "אזור סוכנים";
+"currency" = "מטבע";
+"choose_currency" = "בחר מטבע";
+"missing_country" = "חסר מדינה";
+"agent_detail_not_entered" = "פרטי הסוכן לא הוכנסו";
+"missing_city" = "חסר עיר";
+"missing_price" = "חסר מחיר";
+"missing_currency" = "חסר מטבע";
+"missing_phonenumber" = "חסר מספר טלפון";
+"select_at_least_one_month" = "בחר לפחות חודש אחד";
+"missing_composition" = "חסר הרכב";
+"missing_free_text" = "חסר טקסט חפשי";
+"missing_type" = "חסר מקום האירוח";
+"missing_day_of_week" = "חסר יום בשבוע";
+"upload_without_pics" = "להעלות בלי תמונות";
+"no_pictures_uploaded" = "לא הועלו תמונות";
+"its_reccommened_to_upload_pictures_to_increase_interest" = "מומלץ מאד להעלות תמונות לפרסם את הדיל";
+"please_fill_out_fields" = "נא למלא את כל השדות";
+"total_deals_published" = "סך הדילים שפורסמו:";
+"total_holidays_sold" = "סך חופשות שנמכרו:";
+"income_for_agents" = "הכנסות לסוכנים:";
+
+"back_to_deals" = "חזרה לדילים";
+"shekel" = "NIS - שקל חדש";
+"dollar" = "USD - דולר";
+"euro" = "EUR - יורו";
+"shekel_short" = "₪";
+
+"shekel_short_abv" = "ש״ח";
+"dollar_short_abv" = "דולר";
+"euro_short_abv" = "יורו";
+
+"back" = "אחור";
+"channel_name" = "nazooza_channel";
+"channel_description" = "Deals Channel";
+"title_activity_notifications" = "NotificationsActivity";
+"notifications" = "התראות";
+"upload" = "פרסם";
+"continue" = "המשך";
+
+"please_wait" = "אנא המתן";
+
+"restore" = "לשחזר";
+"not_chosen" = "לא נבחר";
+"all_notifications" = "כל ההתראות";
+"country_according_to_filter" = "מדינה לפי הסינון";
+"turn_off_all_notifications" = "כבה את כל ההתראות";
+"only_notified_with_deals_from_your_selected_departure_country" = "אתם מקבלים התראות רק על דילים ממדינת המוצא שבחרתם";
+"no_country_selected_in_filters" = "לא בחרת מדינה בסינון";
+"no_country_selected_in_filters_detailed" = "כדי לקבל התראות ממדינה אחת, עליך לבחור מדינה אחת בסינון";
+"title_activity_filters_list" = "FiltersListActivity";
+"yes" = "כן";
+"choose_months" = "בחר חודשים";
+"details_of_the_deal" = "פרטי הדיל";
+"details_of_the_deal_explanation" = "רשום את פרטי הדיל, שם המלון, עיר ומדינה, תאריכים, מחירים להרכבים עם ילדים, תיאור על המלון.";
+"email_verification" = "אימות מייל";
+"email_sent_please_verify" = "נשלח מייל, אנא פתח את המייל שלך ואמת את הכתובת שלך";
+"i_have_verified" = "אימתתי";
+"email_not_verified" = "מייל לא מאומת";
+"back_to_deals" = "חזרה לדילים";
+"email_not_verified_try_log_in_again" = "מייל לא מאומת. נסה שוב ליכנס לחשבון שלך";
+"confirm_upload" =  "האם להעלות את הדיל? הדיל אינו ניתן לשינוי לאחר העלאה.";
+"email_sent_to_reset_password" = "שלחנו לך אימייל לשחזור סיסמה";
+"continue_without_pictures" = "המשך בלי תמונות";
+"email_not_valid" = "מייל לא תקין";
+"months" = "חודשים";
+"full_terms_conditions_agent" = "סוכנים תנאים כלליים";
+"home_page" = "דף הבית";
+"filter_deals" = "סינון דילים";
+"phone_notifications" = "התראות לטלפון";
+"customer_recomendations" = "לקוחות ממליצים";
+"terms_of_use" = "תנאי שימוש";
+"contact_us" = "צור קשר";
+"hotel" = "מלון";
+"hostel" = "בית הארחה";
+"kibbutz" = "קיבוץ";
+"tzimmer" = "צימר / בקתה";
+"villa" = "וילה";
+"apartment" = "דירת נופש";
+"village" = "כפר נופש";
+"camping" = "קמפינג";
+"organised_trip_abroad" = "טיול מאורגן בחו׳׳ל";
+"organised_trip_israel" = "טיול מאורגן בארץ";
+"sailing" = "הפלגה";
+"rooms_tzimmer_per_hour" = "חדרים וצימרים לפי שעה";
+"meals" = "ארוחות";
+"waterpark" = "פארק מים";
+"kosher_place" = "אירוח כשר";
+"near_chabad" = "בקרבת בית חב׳׳ד";
+"near_kosher_restaurants" = "בקרבת מסעדות כשרות";
+"sleep_only" = "לינה בלבד";
+"breakfast" = "ארוחת בוקר";
+"half_pensioner" = "חצי פנסיון";
+"full_pensioner" = "פנסיון מלא";
+"beach" = "חוף ים";
+"pool" = "בריכה";
+"heated_pool" = "בריכה מחוממת";
+"jacuzzi" = "ג׳קוזי";
+"spa" = "ספא";
+"saturday_flights" = "טיסות בשבת";
+"choose_area" = "בחר איזור";
+"center" = "מרכז";
+"north" = "צפון";
+"south" = "דרום";
+"title_activity_choose_city" = "chooseCityActivity";
+"choose_country_first" = "עליך לבחור מדינה";
+"meal_all_included" = "הכל כלול";
+"price_person_starts_from" = "מחיר לאדם החל מ: ";
+"price_person_short" = "לאדם";
+"last_minute_deal" = "הדיל הרגע האחרון";
+"free_text_first_line" = "שורה ראשונה של הדיל";
+"free_text_first_line_details" = "שורה ראשונה, מומלץ לרשום את שם העיר והמדינה, עד 17 תווים";
+"missing_first_line_text" = "חסר שורה ראשונה של הדיל";
+"only_deals_below" = "כל הדילים מהמחיר הזה ופחות";
+"dont_show_saturday_flights" = "האם חשוב לכם לא לטוס בשבת/חג?";
+"no_saturday_flights" = "ללא טיסות בשבת";
+"deal_colon" = "דיל:";
+"filter_area" = "האם ברצונכם לסנן גם את האיזור?";
+"name" = "שם";
+"phone_number" = "מספר טלפון";
+"missing_details" = "שדות חסרים";
+"check_out_app" = "הורד את האפליקציה";
+
+"country" = "מדינה";
+"city" = "עיר";
+"clear_all" = "נקה הכל";
+"choose_months_multiple" = "מתי תרצו לנסוע? ניתן לבחור יותר מבחירה אחת.";
+"loading_deals" = "מורידים את הדילים";
+"deal" = "דיל";
+
+"no_active_subscription" = "אין לך מנוי פעיל";
+"active_subscription" = "יש לך מנוי פעיל";
+
+"iap_small_print_one" = "רכישה של ";
+
+"iap_small_print_two" = "יוחל על חשבון iTunes שלך עם אישור הרכישה והמינוי יחודש באופן אוטומטי חודשי, אלא אם כן הוא בוטל תוך 24 שעות לפני תום התקופה הנוכחית. החשבון יחויב בגין חידוש תוך 24 שעות לפני תום התקופה הנוכחית. אתה יכול לבטל בכל עת באמצעות הגדרות חשבון iTunes שלך. מדיניות פרטיות, תנאים והגבלות";
+"email_already_in_use" = "מייל לא תקין או לא קיים במערכת";
+"deal_saved_success" = "הדיל נשמר בהצלחה";
+"upload_image_message_indicator" = "יש להמתין מספר שניות לאחר העלאת התמונה לסיום התהליך";
+"couples_and_families" = "זוגות ומשפחות";
+"missing_country_code" = "נא להזין קוד מדינה חוקי";
+"missing_phone_number" = "נא להזין מספר טלפון חוקי";
+"full_terms_conditions_user" = "תנאי שימוש גולשים_ז";
+"alert_phone_cant_change" = "לשינוי מספר טלפון יש להתנתק ולבצע רישום משתמש חדש";
+"menu_home" = "בית";
+"delete_account" = "מחק חשבון";
+"delete_account_alert" = "האם אתה בטוח שברצונך למחוק חשבון זה?";
+"whatsapp_more_info" = "אבקש פרטים על הדיל שפרסמת באפליקציית נזוזה - naZOOZa";
+"app_share" = "לעסקאות סודיותהורד את אפליקציית ולחופשות בטלפון שלך,Nazzoza";
+
+//"app_share" = "להורדת חיפוש האפליקציה
+//NaZooZa
+//בחנות האפליקציות" ;

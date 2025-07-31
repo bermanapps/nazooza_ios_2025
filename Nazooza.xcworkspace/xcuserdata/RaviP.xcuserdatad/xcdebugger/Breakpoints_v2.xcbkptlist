@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "F84C1B78-57D5-4D93-806C-D03FA48F32CD"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C0A78498-3664-449E-9579-BB07914CFF3E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "AgentMethods.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "70"
+            endingLineNumber = "70"
+            landmarkName = "sendVerificationMail()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "C0A78498-3664-449E-9579-BB07914CFF3E - de7d1dd5fd1637e4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in closure #1 (Swift.Int) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Error&gt;) -&gt; () in closure #1 (Swift.Bool) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Error&gt;) -&gt; () in __C.UIViewController.sendVerificationMail() -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/AgentMethods.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "70"
+                  endingLineNumber = "70"
+                  offsetFromSymbolStart = "498">
+               </Location>
+               <Location
+                  uuid = "C0A78498-3664-449E-9579-BB07914CFF3E - de7d1dd5fd1637e4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in closure #1 (Swift.Int) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Error&gt;) -&gt; () in closure #1 (Swift.Bool) -&gt; () in closure #1 (Swift.Optional&lt;Swift.Error&gt;) -&gt; () in __C.UIViewController.sendVerificationMail() -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/AgentMethods.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "70"
+                  endingLineNumber = "70"
+                  offsetFromSymbolStart = "452">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DD886EC0-26B9-4E45-BCCC-25316F565679"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nazooza/ViewControllers/AgentArea/LogIn/AgentLogInViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "63"
+            endingLineNumber = "63"
+            landmarkName = "phoneAuthLogin(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "DD886EC0-26B9-4E45-BCCC-25316F565679 - fe2eeb33bc51431c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.String&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in NaZOOZa_deals___hotels.AgentLogInViewController.phoneAuthLogin(Swift.String) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/AgentArea/LogIn/AgentLogInViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "63"
+                  endingLineNumber = "63"
+                  offsetFromSymbolStart = "125">
+               </Location>
+               <Location
+                  uuid = "DD886EC0-26B9-4E45-BCCC-25316F565679 - fe2eeb33bc51431c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.String&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in NaZOOZa_deals___hotels.AgentLogInViewController.phoneAuthLogin(Swift.String) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/AgentArea/LogIn/AgentLogInViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "63"
+                  endingLineNumber = "63"
+                  offsetFromSymbolStart = "88">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1C352765-154E-426B-B173-B8AE2E799E14"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nazooza/ViewControllers/AgentArea/LogIn/AgentLogInViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "260"
+            endingLineNumber = "260"
+            landmarkName = "displayError(_:from:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "1C352765-154E-426B-B173-B8AE2E799E14 - 698aaadfb1a07a5d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "__C.UIViewController.displayError(_: Swift.Optional&lt;Swift.Error&gt;, from: Swift.StaticString) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/AgentArea/LogIn/AgentLogInViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "260"
+                  endingLineNumber = "260"
+                  offsetFromSymbolStart = "1726">
+               </Location>
+               <Location
+                  uuid = "1C352765-154E-426B-B173-B8AE2E799E14 - 698aaadfb1a07a5d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "__C.UIViewController.displayError(_: Swift.Optional&lt;Swift.Error&gt;, from: Swift.StaticString) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/AgentArea/LogIn/AgentLogInViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "260"
+                  endingLineNumber = "260"
+                  offsetFromSymbolStart = "1888">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1C52B898-05B2-4422-B1F0-23715219B474"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nazooza/DatabaseFunctions/ReadDatabaseFunctions.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "75"
+            endingLineNumber = "75"
+            landmarkName = "readTotalProfitsFromDb(db:noUidCallback:callback:)"
+            landmarkType = "9">
+            <Locations>
+               <Location
+                  uuid = "1C52B898-05B2-4422-B1F0-23715219B474 - a00e13480d3dfe7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;__C.FIRDocumentSnapshot&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in NaZOOZa_deals___hotels.readTotalProfitsFromDb(db: __C.FIRFirestore, noUidCallback: () -&gt; (), callback: ((Swift.Int, Swift.Int)) -&gt; ()) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/DatabaseFunctions/ReadDatabaseFunctions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "75"
+                  endingLineNumber = "75"
+                  offsetFromSymbolStart = "250">
+               </Location>
+               <Location
+                  uuid = "1C52B898-05B2-4422-B1F0-23715219B474 - a00e13480d3dfe7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;__C.FIRDocumentSnapshot&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in NaZOOZa_deals___hotels.readTotalProfitsFromDb(db: __C.FIRFirestore, noUidCallback: () -&gt; (), callback: ((Swift.Int, Swift.Int)) -&gt; ()) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/DatabaseFunctions/ReadDatabaseFunctions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "75"
+                  endingLineNumber = "75"
+                  offsetFromSymbolStart = "285">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "60A46497-B608-4C03-9F42-525742B8F18F"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "AgentDatabaseFunctions.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "129"
+            endingLineNumber = "129"
+            landmarkName = "updateAgentDetails(_:_:_:callback:)"
+            landmarkType = "9">
+            <Locations>
+               <Location
+                  uuid = "60A46497-B608-4C03-9F42-525742B8F18F - 64c2f366fdf39781"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "NaZOOZa_deals___hotels.updateAgentDetails(_: __C.FIRFirestore, _: Swift.String, _: NaZOOZa_deals___hotels.Agent, callback: () -&gt; ()) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/AgentDatabaseFunctions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "129"
+                  endingLineNumber = "129"
+                  offsetFromSymbolStart = "998">
+               </Location>
+               <Location
+                  uuid = "60A46497-B608-4C03-9F42-525742B8F18F - 64c2f366fdf39781"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "NaZOOZa_deals___hotels.updateAgentDetails(_: __C.FIRFirestore, _: Swift.String, _: NaZOOZa_deals___hotels.Agent, callback: () -&gt; ()) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/AgentDatabaseFunctions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "129"
+                  endingLineNumber = "129"
+                  offsetFromSymbolStart = "756">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "FE04E800-2F51-4F7E-AFF7-29D365994B38"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nazooza/ViewControllers/DealsViewControllers/MainPage/MainDealsViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "137"
+            endingLineNumber = "137"
+            landmarkName = "dealTextToShare(sender:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "FE04E800-2F51-4F7E-AFF7-29D365994B38 - 16bd7ffec552e74f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "NaZOOZa_deals___hotels.MainDealsViewController.dealTextToShare(sender: __C.UIButton) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/DealsViewControllers/MainPage/MainDealsViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "137"
+                  endingLineNumber = "137"
+                  offsetFromSymbolStart = "397">
+               </Location>
+               <Location
+                  uuid = "FE04E800-2F51-4F7E-AFF7-29D365994B38 - 16bd7ffec552e74f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "NaZOOZa_deals___hotels.MainDealsViewController.dealTextToShare(sender: __C.UIButton) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/DealsViewControllers/MainPage/MainDealsViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "137"
+                  endingLineNumber = "137"
+                  offsetFromSymbolStart = "352">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "40B5FFB9-FB38-410C-8901-94090DCD2A67"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nazooza/ViewControllers/AgentArea/UploadNewDeal/UploadNewDealViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "747"
+            endingLineNumber = "747"
+            landmarkName = "backToFilterFromMultipleSelectionViewController(_:_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "40B5FFB9-FB38-410C-8901-94090DCD2A67 - 8345a482f941e407"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "NaZOOZa_deals___hotels.UploadNewDealViewController.backToFilterFromMultipleSelectionViewController(Swift.Array&lt;Swift.String&gt;, Swift.Int) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/AgentArea/UploadNewDeal/UploadNewDealViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "747"
+                  endingLineNumber = "747"
+                  offsetFromSymbolStart = "162">
+               </Location>
+               <Location
+                  uuid = "40B5FFB9-FB38-410C-8901-94090DCD2A67 - 8345a482f941e407"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "NaZOOZa_deals___hotels.UploadNewDealViewController.backToFilterFromMultipleSelectionViewController(Swift.Array&lt;Swift.String&gt;, Swift.Int) -&gt; ()"
+                  moduleName = "NaZOOZa deals &amp; hotels"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/RaviP/Documents/SMT%20Labs/Nazooza/Nazooza/ViewControllers/AgentArea/UploadNewDeal/UploadNewDealViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "747"
+                  endingLineNumber = "747"
+                  offsetFromSymbolStart = "188">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4A450DDA-DC93-4B5B-B765-B43E4D2A465C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Pods/FirebaseAuth/FirebaseAuth/Sources/Public/FIRAuth.h"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "367"
+            endingLineNumber = "367"
+            landmarkName = "FIRAuth"
+            landmarkType = "2">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

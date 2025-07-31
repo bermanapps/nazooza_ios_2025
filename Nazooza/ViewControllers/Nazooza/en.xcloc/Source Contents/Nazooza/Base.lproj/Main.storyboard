@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="16096" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Splash Screen View Controller-->
+        <scene sceneID="faf-53-LmL">
+            <objects>
+                <viewController id="iTX-Ia-zNw" customClass="SplashScreenViewController" customModule="Nazooza" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LFL-zD-MuJ">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="splash_screen_background" adjustsImageSizeForAccessibilityContentSizeCategory="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3cV-0T-8h0">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <constraints>
+                            <constraint firstItem="3cV-0T-8h0" firstAttribute="top" secondItem="LFL-zD-MuJ" secondAttribute="top" id="GRm-gd-xXN"/>
+                            <constraint firstItem="3cV-0T-8h0" firstAttribute="trailing" secondItem="kq3-f4-9j4" secondAttribute="trailing" id="Mmg-bc-9XM"/>
+                            <constraint firstAttribute="bottom" secondItem="3cV-0T-8h0" secondAttribute="bottom" id="cXQ-qb-ewt"/>
+                            <constraint firstItem="3cV-0T-8h0" firstAttribute="leading" secondItem="kq3-f4-9j4" secondAttribute="leading" id="gTk-zW-9sQ"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="kq3-f4-9j4"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="UIr-s1-Qww" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1810.144927536232" y="77.678571428571431"/>
+        </scene>
+        <!--Users Terms Conditions View Controller-->
+        <scene sceneID="Gm1-iJ-w42">
+            <objects>
+                <viewController id="Kbr-9e-bDg" customClass="UsersTermsConditionsViewController" customModule="Nazooza" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="9R2-A3-pcU">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ivf-Rx-DIi">
+                                <rect key="frame" x="0.0" y="812" width="414" height="84"/>
+                                <color key="backgroundColor" red="0.86020720009999996" green="0.46989011759999999" blue="0.20137444139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="H9y-MV-Jti"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="26"/>
+                                <state key="normal" title="Continue">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <constraints>
+                            <constraint firstItem="ivf-Rx-DIi" firstAttribute="leading" secondItem="8fu-DI-7Xk" secondAttribute="leading" id="8wp-v0-hEt"/>
+                            <constraint firstAttribute="bottom" secondItem="ivf-Rx-DIi" secondAttribute="bottom" id="KGq-WE-Uwu"/>
+                            <constraint firstItem="ivf-Rx-DIi" firstAttribute="trailing" secondItem="8fu-DI-7Xk" secondAttribute="trailing" id="Pu3-xf-eIw"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="8fu-DI-7Xk"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ldR-Hq-gWr" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-953.62318840579712" y="77.678571428571431"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Nazooza" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="18" translatesAutoresizingMaskIntoConstraints="NO" id="TUA-OQ-Bsj">
+                                <rect key="frame" x="10" y="54" width="394" height="798"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0gM-PQ-s6p">
+                                        <rect key="frame" x="0.0" y="0.0" width="394" height="50"/>
+                                        <state key="normal" title="Log out"/>
+                                        <connections>
+                                            <action selector="logOutButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="u8m-U2-LxJ"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dXZ-ZN-Feh">
+                                        <rect key="frame" x="0.0" y="68" width="394" height="50"/>
+                                        <state key="normal" title="Change name"/>
+                                        <connections>
+                                            <action selector="changeNameButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="MUh-x0-ZXk"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PeJ-Ik-Qa9">
+                                        <rect key="frame" x="0.0" y="136" width="394" height="50"/>
+                                        <state key="normal" title="Sign In Anonimously"/>
+                                        <connections>
+                                            <action selector="signInAnonymouslyButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Xvc-6N-to2"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TPL-Q4-UBa">
+                                        <rect key="frame" x="0.0" y="204" width="394" height="50"/>
+                                        <state key="normal" title="Read total number of agents"/>
+                                        <connections>
+                                            <action selector="readTotalNumberAgentsButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="crw-hh-BHB"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TS3-IG-98W">
+                                        <rect key="frame" x="0.0" y="272" width="394" height="50"/>
+                                        <state key="normal" title="Get users display name"/>
+                                        <connections>
+                                            <action selector="getUesrsDisplayName:" destination="BYZ-38-t0r" eventType="touchUpInside" id="XGL-yb-Uo0"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xYn-Zr-vcy">
+                                        <rect key="frame" x="0.0" y="340" width="394" height="50"/>
+                                        <state key="normal" title="Uid"/>
+                                        <connections>
+                                            <action selector="isAnonymous:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ZXX-Av-agc"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gve-AN-YO6">
+                                        <rect key="frame" x="0.0" y="408" width="394" height="50"/>
+                                        <state key="normal" title="Button"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZoT-EM-Dvv">
+                                        <rect key="frame" x="0.0" y="476" width="394" height="50"/>
+                                        <state key="normal" title="Button"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="488-FW-JpD">
+                                        <rect key="frame" x="0.0" y="544" width="394" height="50"/>
+                                        <state key="normal" title="Button"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ug4-Hf-zCm">
+                                        <rect key="frame" x="0.0" y="612" width="394" height="50"/>
+                                        <state key="normal" title="Button"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="YWM-KJ-Q8R">
+                                        <rect key="frame" x="0.0" y="680" width="394" height="50"/>
+                                        <state key="normal" title="Button"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BFM-WW-qsb">
+                                        <rect key="frame" x="0.0" y="748" width="394" height="50"/>
+                                        <state key="normal" title="Button"/>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemPurpleColor" red="0.68627450980000004" green="0.32156862749999998" blue="0.87058823529999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="TUA-OQ-Bsj" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="10" id="Fqz-hf-pdf"/>
+                            <constraint firstItem="TUA-OQ-Bsj" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="10" id="iq8-aE-Q9W"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="TUA-OQ-Bsj" secondAttribute="trailing" constant="10" id="kSS-ef-qSv"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="TUA-OQ-Bsj" secondAttribute="bottom" constant="10" id="ust-Xm-xgS"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                    </view>
+                    <connections>
+                        <outlet property="parentViewBackground" destination="8bC-Xf-vdC" id="amc-I0-dBC"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="131.8840579710145" y="97.767857142857139"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="splash_screen_background" width="1440" height="2560"/>
+    </resources>
+</document>

@@ -1,0 +1,1359 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17CAC671D369EBFE2C0841AF /* Pods_Nazooza.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F335C6EF18B0A153DC0237F0 /* Pods_Nazooza.framework */; };
+		1BE405DFA8CAB723C24F6AF7 /* Pods_Nazooza_NazoozaUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42D8DA7CBFA882F499FDC29D /* Pods_Nazooza_NazoozaUITests.framework */; };
+		670E7D012448C5C9001586B6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D002448C5C9001586B6 /* AppDelegate.swift */; };
+		670E7D032448C5C9001586B6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D022448C5C9001586B6 /* SceneDelegate.swift */; };
+		670E7D052448C5C9001586B6 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D042448C5C9001586B6 /* ViewController.swift */; };
+		670E7D0A2448C5CB001586B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 670E7D092448C5CB001586B6 /* Assets.xcassets */; };
+		670E7D0D2448C5CB001586B6 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 670E7D0B2448C5CB001586B6 /* LaunchScreen.storyboard */; };
+		670E7D182448C5CB001586B6 /* NazoozaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D172448C5CB001586B6 /* NazoozaTests.swift */; };
+		670E7D232448C5CC001586B6 /* NazoozaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D222448C5CC001586B6 /* NazoozaUITests.swift */; };
+		670E7D362448CE15001586B6 /* AuthFirebaseHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D352448CE15001586B6 /* AuthFirebaseHelper.swift */; };
+		670E7D382448DBAA001586B6 /* MyConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D372448DBAA001586B6 /* MyConstants.swift */; };
+		670E7D3A2448DCDF001586B6 /* ReadDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D392448DCDF001586B6 /* ReadDatabaseFunctions.swift */; };
+		67341CDC24844CCC001274C3 /* DealPictureCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67341CDB24844CCC001274C3 /* DealPictureCollectionViewCell.swift */; };
+		67341CE1248450DD001274C3 /* DealPictureCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67341CDB24844CCC001274C3 /* DealPictureCollectionViewCell.swift */; };
+		67341CE2248450DE001274C3 /* DealPictureCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67341CDB24844CCC001274C3 /* DealPictureCollectionViewCell.swift */; };
+		6749C3AE249B97F800A3141F /* UploadPictureOfDealTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3AD249B97F800A3141F /* UploadPictureOfDealTableViewCell.swift */; };
+		6749C3B1249BA11900A3141F /* AgentLogInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3B0249BA11900A3141F /* AgentLogInViewController.swift */; };
+		6749C3B3249BA8B400A3141F /* AgentSignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3B2249BA8B400A3141F /* AgentSignUpViewController.swift */; };
+		6749C3B6249BBC2C00A3141F /* AgentDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3B5249BBC2C00A3141F /* AgentDatabaseFunctions.swift */; };
+		6749C3B8249C996C00A3141F /* AgentMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3B7249C996C00A3141F /* AgentMethods.swift */; };
+		6749C3BA24A11E4F00A3141F /* AgentPayments.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3B924A11E4F00A3141F /* AgentPayments.swift */; };
+		6749C3BC24A1360800A3141F /* NotificationSender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3BB24A1360800A3141F /* NotificationSender.swift */; };
+		6749C3BE24A264F600A3141F /* ChooseCityViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3BD24A264F600A3141F /* ChooseCityViewController.swift */; };
+		6749C3C024A2651500A3141F /* ChooseCityTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3BF24A2651500A3141F /* ChooseCityTableViewCell.swift */; };
+		6749C3C224A267BE00A3141F /* IsraelCityList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3C124A267BE00A3141F /* IsraelCityList.swift */; };
+		6749C3C424A268D800A3141F /* RequestCities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3C324A268D800A3141F /* RequestCities.swift */; };
+		6749C3C624A3AFD400A3141F /* Reachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3C524A3AFD400A3141F /* Reachability.swift */; };
+		6749C3C924A3B9E100A3141F /* PurchaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6749C3C824A3B9E100A3141F /* PurchaseViewController.swift */; };
+		675FFFB02475A5990085F611 /* DealTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675FFFAF2475A5990085F611 /* DealTableViewCell.swift */; };
+		67621FB324E9AC7E00F283BE /* LoadingOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67621FB224E9AC7E00F283BE /* LoadingOverlay.swift */; };
+		6777A3FF248D87B800220C37 /* TabBarMainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A3FE248D87B800220C37 /* TabBarMainViewController.swift */; };
+		6777A402248D88ED00220C37 /* GetDealsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A401248D88ED00220C37 /* GetDealsViewController.swift */; };
+		6777A404248D89DE00220C37 /* FilterDeals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A403248D89DE00220C37 /* FilterDeals.swift */; };
+		6777A40B248EC11E00220C37 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6777A40A248EC11E00220C37 /* Main.storyboard */; };
+		6777A40C248EC11E00220C37 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6777A40A248EC11E00220C37 /* Main.storyboard */; };
+		6777A40D248EC11E00220C37 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6777A40A248EC11E00220C37 /* Main.storyboard */; };
+		6777A40F24900FCB00220C37 /* WriteDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A40E24900FCB00220C37 /* WriteDatabaseFunctions.swift */; };
+		6777A41024900FCB00220C37 /* WriteDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A40E24900FCB00220C37 /* WriteDatabaseFunctions.swift */; };
+		6777A41124900FCB00220C37 /* WriteDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A40E24900FCB00220C37 /* WriteDatabaseFunctions.swift */; };
+		6777A4132491412D00220C37 /* GetDealsMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A4122491412D00220C37 /* GetDealsMethods.swift */; };
+		6777A4142491412D00220C37 /* GetDealsMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A4122491412D00220C37 /* GetDealsMethods.swift */; };
+		6777A4152491412D00220C37 /* GetDealsMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A4122491412D00220C37 /* GetDealsMethods.swift */; };
+		6777A417249143F600220C37 /* EmailSignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A416249143F600220C37 /* EmailSignUpViewController.swift */; };
+		6777A418249143F600220C37 /* EmailSignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A416249143F600220C37 /* EmailSignUpViewController.swift */; };
+		6777A419249143F600220C37 /* EmailSignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A416249143F600220C37 /* EmailSignUpViewController.swift */; };
+		6777A41B24915B5C00220C37 /* RealtimeDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A41A24915B5C00220C37 /* RealtimeDatabaseFunctions.swift */; };
+		6777A41C24915B5C00220C37 /* RealtimeDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A41A24915B5C00220C37 /* RealtimeDatabaseFunctions.swift */; };
+		6777A41D24915B5C00220C37 /* RealtimeDatabaseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A41A24915B5C00220C37 /* RealtimeDatabaseFunctions.swift */; };
+		6777A41F2492AF0600220C37 /* NotificationsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A41E2492AF0600220C37 /* NotificationsViewController.swift */; };
+		6777A4222492C48D00220C37 /* TopicSubscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A4212492C48D00220C37 /* TopicSubscription.swift */; };
+		6777A42624992AA800220C37 /* AgentHomePageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A42524992AA800220C37 /* AgentHomePageViewController.swift */; };
+		6777A42824992F5A00220C37 /* PersonalDetailsAgentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A42724992F5A00220C37 /* PersonalDetailsAgentsViewController.swift */; };
+		6777A42B2499325500220C37 /* AgentDetailsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A42A2499325500220C37 /* AgentDetailsCell.swift */; };
+		6777A42D2499327900220C37 /* AgentFieldCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A42C2499327900220C37 /* AgentFieldCell.swift */; };
+		6777A42F2499329100220C37 /* AgentLogoCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A42E2499329100220C37 /* AgentLogoCell.swift */; };
+		6777A431249952B300220C37 /* UploadNewDealViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A430249952B300220C37 /* UploadNewDealViewController.swift */; };
+		6777A43424995B7800220C37 /* DealFieldCellLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A43324995B7800220C37 /* DealFieldCellLabel.swift */; };
+		6777A436249A8F1B00220C37 /* TextViewDealCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A435249A8F1B00220C37 /* TextViewDealCell.swift */; };
+		6777A438249A9E7800220C37 /* TextViewDealCellWithTitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A437249A9E7800220C37 /* TextViewDealCellWithTitle.swift */; };
+		6777A43A249AB7F200220C37 /* SaturdayFlightsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6777A439249AB7F200220C37 /* SaturdayFlightsCell.swift */; };
+		6780282B2471C86A00EE4F17 /* ChooseCountryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6780282A2471C86A00EE4F17 /* ChooseCountryViewController.swift */; };
+		6780282D2471CA2600EE4F17 /* CountryList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6780282C2471CA2500EE4F17 /* CountryList.swift */; };
+		678028302471CB9400EE4F17 /* ChooseCountryCellTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6780282F2471CB9400EE4F17 /* ChooseCountryCellTableViewCell.swift */; };
+		678028332471DA8900EE4F17 /* UserDefaultsHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 678028322471DA8900EE4F17 /* UserDefaultsHelper.swift */; };
+		678028362473001600EE4F17 /* MainDealsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 678028352473001600EE4F17 /* MainDealsViewController.swift */; };
+		67802838247300AD00EE4F17 /* NazoozaDetailsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67802837247300AD00EE4F17 /* NazoozaDetailsCell.swift */; };
+		6780283A247308B400EE4F17 /* NazoozaTitleCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67802839247308B400EE4F17 /* NazoozaTitleCell.swift */; };
+		6780283C2473134600EE4F17 /* NumberExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6780283B2473134600EE4F17 /* NumberExtensions.swift */; };
+		6780283E2473210100EE4F17 /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6780283D2473210100EE4F17 /* Agent.swift */; };
+		679013CE246472CE00751BAD /* SplashScreenViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679013CD246472CE00751BAD /* SplashScreenViewController.swift */; };
+		679013D02464730100751BAD /* UsersTermsConditionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679013CF2464730100751BAD /* UsersTermsConditionsViewController.swift */; };
+		679013D524647D5B00751BAD /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 679013D724647D5B00751BAD /* Localizable.strings */; };
+		679013E3246490B300751BAD /* DepartureCountryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679013E2246490B300751BAD /* DepartureCountryViewController.swift */; };
+		679013E52464914300751BAD /* MyColours.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679013E42464914300751BAD /* MyColours.swift */; };
+		679013E72464923A00751BAD /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679013E62464923A00751BAD /* Utils.swift */; };
+		679013EE2464A03C00751BAD /* DatabaseConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679013ED2464A03C00751BAD /* DatabaseConstants.swift */; };
+		67A0F8042474763B00483AE7 /* Deal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A0F8032474763B00483AE7 /* Deal.swift */; };
+		67A4CE8E2476FDB2008E883A /* MyExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A4CE8D2476FDB2008E883A /* MyExtensions.swift */; };
+		67A4CE90247AF8B0008E883A /* TranslateFromDb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A4CE8F247AF8B0008E883A /* TranslateFromDb.swift */; };
+		67A4CE92247B020E008E883A /* DealViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A4CE91247B020E008E883A /* DealViewController.swift */; };
+		67A4CE9D247C5AFF008E883A /* BubbleCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A4CE9C247C5AFF008E883A /* BubbleCollectionViewCell.swift */; };
+		67A4CEA0247D8496008E883A /* DynamicHeightCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A4CE9F247D8496008E883A /* DynamicHeightCollectionView.swift */; };
+		67A4CEA2247D9947008E883A /* DisplayTextHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A4CEA1247D9947008E883A /* DisplayTextHelpers.swift */; };
+		67A4CEA4247DA338008E883A /* ActualGradientButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A4CEA3247DA338008E883A /* ActualGradientButton.swift */; };
+		67AAC52324CA13320013999E /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 67AAC52524CA13320013999E /* InfoPlist.strings */; };
+		67AAC52724CA176D0013999E /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 67AAC52524CA13320013999E /* InfoPlist.strings */; };
+		67AAC52924CF634A0013999E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 67AAC52824CF634A0013999E /* GoogleService-Info.plist */; };
+		67AAC52A24CF634A0013999E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 67AAC52824CF634A0013999E /* GoogleService-Info.plist */; };
+		67AAC52B24CF634A0013999E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 67AAC52824CF634A0013999E /* GoogleService-Info.plist */; };
+		67AAC52E24D08CC80013999E /* SwiftyStoreKit in Frameworks */ = {isa = PBXBuildFile; productRef = 67AAC52D24D08CC80013999E /* SwiftyStoreKit */; };
+		67AAC53024D091900013999E /* IAPMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67AAC52F24D091900013999E /* IAPMethods.swift */; };
+		67AAC53124D091900013999E /* IAPMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67AAC52F24D091900013999E /* IAPMethods.swift */; };
+		67AAC53224D091900013999E /* IAPMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67AAC52F24D091900013999E /* IAPMethods.swift */; };
+		67CB9BB424856B7C00BCE81C /* FiltersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BB324856B7C00BCE81C /* FiltersViewController.swift */; };
+		67CB9BB624857F0A00BCE81C /* FilterItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BB524857F0A00BCE81C /* FilterItem.swift */; };
+		67CB9BB82485847E00BCE81C /* FilterHelperMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BB72485847E00BCE81C /* FilterHelperMethods.swift */; };
+		67CB9BBA2485866400BCE81C /* FilterItemTableTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BB92485866400BCE81C /* FilterItemTableTableViewCell.swift */; };
+		67CB9BBC2486C7B600BCE81C /* AlertHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BBB2486C7B600BCE81C /* AlertHelper.swift */; };
+		67CB9BBE2486DE2800BCE81C /* MultipleSelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BBD2486DE2800BCE81C /* MultipleSelectionViewController.swift */; };
+		67CB9BC024897E8300BCE81C /* ContentsSizedTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BBF24897E8300BCE81C /* ContentsSizedTableView.swift */; };
+		903199BC6BD1889B25751C3A /* Pods_NazoozaTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 61E52C962F857D2B0DF9F475 /* Pods_NazoozaTests.framework */; };
+		B10B2D6C2AEA1D9E0026B6A3 /* SideMenu in Frameworks */ = {isa = PBXBuildFile; productRef = B10B2D6B2AEA1D9E0026B6A3 /* SideMenu */; };
+		B10B2D722AEA7BC90026B6A3 /* about_us_en.txt in Resources */ = {isa = PBXBuildFile; fileRef = B10B2D6E2AEA7BC80026B6A3 /* about_us_en.txt */; };
+		B10B2D742AEA7BC90026B6A3 /* about_us_hebrew.txt in Resources */ = {isa = PBXBuildFile; fileRef = B10B2D702AEA7BC90026B6A3 /* about_us_hebrew.txt */; };
+		B10B2D7B2AEA84650026B6A3 /* about_us.pdf in Resources */ = {isa = PBXBuildFile; fileRef = B10B2D792AEA84650026B6A3 /* about_us.pdf */; };
+		B10B2D7C2AEA84650026B6A3 /* about_us_hebrew.pdf in Resources */ = {isa = PBXBuildFile; fileRef = B10B2D7A2AEA84650026B6A3 /* about_us_hebrew.pdf */; };
+		B1A2695F2AE266AA0034D5CF /* תנאי שימוש גולשים_ז.pdf in Resources */ = {isa = PBXBuildFile; fileRef = B1A2695D2AE266A90034D5CF /* תנאי שימוש גולשים_ז.pdf */; };
+		B1A269622AE269260034D5CF /* Terms&Condition.docx in Resources */ = {isa = PBXBuildFile; fileRef = B1A269612AE269250034D5CF /* Terms&Condition.docx */; };
+		B1A269642AE26A660034D5CF /* visitor_terms.pdf in Resources */ = {isa = PBXBuildFile; fileRef = B1A269632AE26A660034D5CF /* visitor_terms.pdf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		670E7D142448C5CB001586B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 670E7CF52448C5C9001586B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 670E7CFC2448C5C9001586B6;
+			remoteInfo = Nazooza;
+		};
+		670E7D1F2448C5CC001586B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 670E7CF52448C5C9001586B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 670E7CFC2448C5C9001586B6;
+			remoteInfo = Nazooza;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1446A89CB5A9F1192AD5A90B /* Pods-Nazooza.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza.debug.xcconfig"; path = "Target Support Files/Pods-Nazooza/Pods-Nazooza.debug.xcconfig"; sourceTree = "<group>"; };
+		3AEE35FFC4E5BB950C0AD937 /* Pods-NazoozaTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NazoozaTests.debug.xcconfig"; path = "Target Support Files/Pods-NazoozaTests/Pods-NazoozaTests.debug.xcconfig"; sourceTree = "<group>"; };
+		42D8DA7CBFA882F499FDC29D /* Pods_Nazooza_NazoozaUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Nazooza_NazoozaUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5637B2CBF9D3FFCB25883D91 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza-NazoozaUITests.debug.xcconfig"; path = "Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		61E52C962F857D2B0DF9F475 /* Pods_NazoozaTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NazoozaTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		670E7CFD2448C5C9001586B6 /* NaZOOZa deals & hotels.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NaZOOZa deals & hotels.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		670E7D002448C5C9001586B6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		670E7D022448C5C9001586B6 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		670E7D042448C5C9001586B6 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		670E7D092448C5CB001586B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		670E7D0C2448C5CB001586B6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		670E7D0E2448C5CB001586B6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		670E7D132448C5CB001586B6 /* NazoozaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NazoozaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		670E7D172448C5CB001586B6 /* NazoozaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NazoozaTests.swift; sourceTree = "<group>"; };
+		670E7D192448C5CB001586B6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		670E7D1E2448C5CC001586B6 /* NazoozaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NazoozaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		670E7D222448C5CC001586B6 /* NazoozaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NazoozaUITests.swift; sourceTree = "<group>"; };
+		670E7D242448C5CC001586B6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		670E7D352448CE15001586B6 /* AuthFirebaseHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthFirebaseHelper.swift; sourceTree = "<group>"; };
+		670E7D372448DBAA001586B6 /* MyConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyConstants.swift; sourceTree = "<group>"; };
+		670E7D392448DCDF001586B6 /* ReadDatabaseFunctions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadDatabaseFunctions.swift; sourceTree = "<group>"; };
+		67341CDB24844CCC001274C3 /* DealPictureCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealPictureCollectionViewCell.swift; sourceTree = "<group>"; };
+		6749C3AD249B97F800A3141F /* UploadPictureOfDealTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadPictureOfDealTableViewCell.swift; sourceTree = "<group>"; };
+		6749C3B0249BA11900A3141F /* AgentLogInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentLogInViewController.swift; sourceTree = "<group>"; };
+		6749C3B2249BA8B400A3141F /* AgentSignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentSignUpViewController.swift; sourceTree = "<group>"; };
+		6749C3B5249BBC2C00A3141F /* AgentDatabaseFunctions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentDatabaseFunctions.swift; sourceTree = "<group>"; };
+		6749C3B7249C996C00A3141F /* AgentMethods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentMethods.swift; sourceTree = "<group>"; };
+		6749C3B924A11E4F00A3141F /* AgentPayments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentPayments.swift; sourceTree = "<group>"; };
+		6749C3BB24A1360800A3141F /* NotificationSender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSender.swift; sourceTree = "<group>"; };
+		6749C3BD24A264F600A3141F /* ChooseCityViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseCityViewController.swift; sourceTree = "<group>"; };
+		6749C3BF24A2651500A3141F /* ChooseCityTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseCityTableViewCell.swift; sourceTree = "<group>"; };
+		6749C3C124A267BE00A3141F /* IsraelCityList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IsraelCityList.swift; sourceTree = "<group>"; };
+		6749C3C324A268D800A3141F /* RequestCities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestCities.swift; sourceTree = "<group>"; };
+		6749C3C524A3AFD400A3141F /* Reachability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reachability.swift; sourceTree = "<group>"; };
+		6749C3C824A3B9E100A3141F /* PurchaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseViewController.swift; sourceTree = "<group>"; };
+		675FFFAF2475A5990085F611 /* DealTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealTableViewCell.swift; sourceTree = "<group>"; };
+		67621FB224E9AC7E00F283BE /* LoadingOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingOverlay.swift; sourceTree = "<group>"; };
+		6777A3FE248D87B800220C37 /* TabBarMainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarMainViewController.swift; sourceTree = "<group>"; };
+		6777A401248D88ED00220C37 /* GetDealsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetDealsViewController.swift; sourceTree = "<group>"; };
+		6777A403248D89DE00220C37 /* FilterDeals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterDeals.swift; sourceTree = "<group>"; };
+		6777A40A248EC11E00220C37 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		6777A40E24900FCB00220C37 /* WriteDatabaseFunctions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WriteDatabaseFunctions.swift; sourceTree = "<group>"; };
+		6777A4122491412D00220C37 /* GetDealsMethods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetDealsMethods.swift; sourceTree = "<group>"; };
+		6777A416249143F600220C37 /* EmailSignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailSignUpViewController.swift; sourceTree = "<group>"; };
+		6777A41A24915B5C00220C37 /* RealtimeDatabaseFunctions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeDatabaseFunctions.swift; sourceTree = "<group>"; };
+		6777A41E2492AF0600220C37 /* NotificationsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsViewController.swift; sourceTree = "<group>"; };
+		6777A4212492C48D00220C37 /* TopicSubscription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicSubscription.swift; sourceTree = "<group>"; };
+		6777A42324969E3E00220C37 /* Nazooza.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Nazooza.entitlements; sourceTree = "<group>"; };
+		6777A42524992AA800220C37 /* AgentHomePageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentHomePageViewController.swift; sourceTree = "<group>"; };
+		6777A42724992F5A00220C37 /* PersonalDetailsAgentsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PersonalDetailsAgentsViewController.swift; path = "../New Group/PersonalDetailsAgentsViewController.swift"; sourceTree = "<group>"; };
+		6777A42A2499325500220C37 /* AgentDetailsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentDetailsCell.swift; sourceTree = "<group>"; };
+		6777A42C2499327900220C37 /* AgentFieldCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentFieldCell.swift; sourceTree = "<group>"; };
+		6777A42E2499329100220C37 /* AgentLogoCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentLogoCell.swift; sourceTree = "<group>"; };
+		6777A430249952B300220C37 /* UploadNewDealViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UploadNewDealViewController.swift; path = Nazooza/ViewControllers/AgentArea/UploadNewDeal/UploadNewDealViewController.swift; sourceTree = SOURCE_ROOT; };
+		6777A43324995B7800220C37 /* DealFieldCellLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealFieldCellLabel.swift; sourceTree = "<group>"; };
+		6777A435249A8F1B00220C37 /* TextViewDealCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextViewDealCell.swift; sourceTree = "<group>"; };
+		6777A437249A9E7800220C37 /* TextViewDealCellWithTitle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextViewDealCellWithTitle.swift; sourceTree = "<group>"; };
+		6777A439249AB7F200220C37 /* SaturdayFlightsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaturdayFlightsCell.swift; sourceTree = "<group>"; };
+		6780282A2471C86A00EE4F17 /* ChooseCountryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseCountryViewController.swift; sourceTree = "<group>"; };
+		6780282C2471CA2500EE4F17 /* CountryList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryList.swift; sourceTree = "<group>"; };
+		6780282F2471CB9400EE4F17 /* ChooseCountryCellTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseCountryCellTableViewCell.swift; sourceTree = "<group>"; };
+		678028322471DA8900EE4F17 /* UserDefaultsHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsHelper.swift; sourceTree = "<group>"; };
+		678028352473001600EE4F17 /* MainDealsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainDealsViewController.swift; sourceTree = "<group>"; };
+		67802837247300AD00EE4F17 /* NazoozaDetailsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NazoozaDetailsCell.swift; sourceTree = "<group>"; };
+		67802839247308B400EE4F17 /* NazoozaTitleCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NazoozaTitleCell.swift; sourceTree = "<group>"; };
+		6780283B2473134600EE4F17 /* NumberExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberExtensions.swift; sourceTree = "<group>"; };
+		6780283D2473210100EE4F17 /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		679013CD246472CE00751BAD /* SplashScreenViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SplashScreenViewController.swift; path = "../New Group/SplashScreenViewController.swift"; sourceTree = "<group>"; };
+		679013CF2464730100751BAD /* UsersTermsConditionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersTermsConditionsViewController.swift; sourceTree = "<group>"; };
+		679013D224647A3800751BAD /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = he.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
+		679013D624647D5B00751BAD /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		679013D824647D6300751BAD /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = he.lproj/Localizable.strings; sourceTree = "<group>"; };
+		679013E2246490B300751BAD /* DepartureCountryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepartureCountryViewController.swift; sourceTree = "<group>"; };
+		679013E42464914300751BAD /* MyColours.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MyColours.swift; sourceTree = "<group>"; };
+		679013E62464923A00751BAD /* Utils.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Utils.swift; sourceTree = "<group>"; };
+		679013ED2464A03C00751BAD /* DatabaseConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseConstants.swift; sourceTree = "<group>"; };
+		67A0F8032474763B00483AE7 /* Deal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deal.swift; sourceTree = "<group>"; };
+		67A4CE8D2476FDB2008E883A /* MyExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyExtensions.swift; sourceTree = "<group>"; };
+		67A4CE8F247AF8B0008E883A /* TranslateFromDb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslateFromDb.swift; sourceTree = "<group>"; };
+		67A4CE91247B020E008E883A /* DealViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealViewController.swift; sourceTree = "<group>"; };
+		67A4CE9C247C5AFF008E883A /* BubbleCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BubbleCollectionViewCell.swift; sourceTree = "<group>"; };
+		67A4CE9F247D8496008E883A /* DynamicHeightCollectionView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DynamicHeightCollectionView.swift; sourceTree = "<group>"; };
+		67A4CEA1247D9947008E883A /* DisplayTextHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayTextHelpers.swift; sourceTree = "<group>"; };
+		67A4CEA3247DA338008E883A /* ActualGradientButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActualGradientButton.swift; sourceTree = "<group>"; };
+		67AAC52424CA13320013999E /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		67AAC52624CA133A0013999E /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = he.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		67AAC52824CF634A0013999E /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		67AAC52F24D091900013999E /* IAPMethods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAPMethods.swift; sourceTree = "<group>"; };
+		67CB9BB324856B7C00BCE81C /* FiltersViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FiltersViewController.swift; sourceTree = "<group>"; };
+		67CB9BB524857F0A00BCE81C /* FilterItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterItem.swift; sourceTree = "<group>"; };
+		67CB9BB72485847E00BCE81C /* FilterHelperMethods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterHelperMethods.swift; sourceTree = "<group>"; };
+		67CB9BB92485866400BCE81C /* FilterItemTableTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterItemTableTableViewCell.swift; sourceTree = "<group>"; };
+		67CB9BBB2486C7B600BCE81C /* AlertHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertHelper.swift; sourceTree = "<group>"; };
+		67CB9BBD2486DE2800BCE81C /* MultipleSelectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MultipleSelectionViewController.swift; path = Nazooza/ViewControllers/HelperViewControllers/MultipleSelectionViewController.swift; sourceTree = SOURCE_ROOT; };
+		67CB9BBF24897E8300BCE81C /* ContentsSizedTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentsSizedTableView.swift; sourceTree = "<group>"; };
+		AE3CBCBF2FCCA21961E0FF6B /* Pods-NazoozaTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NazoozaTests.release.xcconfig"; path = "Target Support Files/Pods-NazoozaTests/Pods-NazoozaTests.release.xcconfig"; sourceTree = "<group>"; };
+		B10B2D6E2AEA7BC80026B6A3 /* about_us_en.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = about_us_en.txt; sourceTree = "<group>"; };
+		B10B2D702AEA7BC90026B6A3 /* about_us_hebrew.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = about_us_hebrew.txt; sourceTree = "<group>"; };
+		B10B2D792AEA84650026B6A3 /* about_us.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = about_us.pdf; sourceTree = "<group>"; };
+		B10B2D7A2AEA84650026B6A3 /* about_us_hebrew.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = about_us_hebrew.pdf; sourceTree = "<group>"; };
+		B1A2695D2AE266A90034D5CF /* תנאי שימוש גולשים_ז.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "תנאי שימוש גולשים_ז.pdf"; sourceTree = "<group>"; };
+		B1A269612AE269250034D5CF /* Terms&Condition.docx */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Terms&Condition.docx"; sourceTree = "<group>"; };
+		B1A269632AE26A660034D5CF /* visitor_terms.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = visitor_terms.pdf; sourceTree = "<group>"; };
+		B766F5D5B79A1E7F8ACC3F98 /* Pods-Nazooza-NazoozaUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza-NazoozaUITests.release.xcconfig"; path = "Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests.release.xcconfig"; sourceTree = "<group>"; };
+		DB1825A51B0B513D88710C5F /* Pods-Nazooza.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza.release.xcconfig"; path = "Target Support Files/Pods-Nazooza/Pods-Nazooza.release.xcconfig"; sourceTree = "<group>"; };
+		F335C6EF18B0A153DC0237F0 /* Pods_Nazooza.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Nazooza.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		670E7CFA2448C5C9001586B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67AAC52E24D08CC80013999E /* SwiftyStoreKit in Frameworks */,
+				B10B2D6C2AEA1D9E0026B6A3 /* SideMenu in Frameworks */,
+				17CAC671D369EBFE2C0841AF /* Pods_Nazooza.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		670E7D102448C5CB001586B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				903199BC6BD1889B25751C3A /* Pods_NazoozaTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		670E7D1B2448C5CC001586B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BE405DFA8CAB723C24F6AF7 /* Pods_Nazooza_NazoozaUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		46A4F9026D7DBDADC7C385AE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				1446A89CB5A9F1192AD5A90B /* Pods-Nazooza.debug.xcconfig */,
+				DB1825A51B0B513D88710C5F /* Pods-Nazooza.release.xcconfig */,
+				5637B2CBF9D3FFCB25883D91 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */,
+				B766F5D5B79A1E7F8ACC3F98 /* Pods-Nazooza-NazoozaUITests.release.xcconfig */,
+				3AEE35FFC4E5BB950C0AD937 /* Pods-NazoozaTests.debug.xcconfig */,
+				AE3CBCBF2FCCA21961E0FF6B /* Pods-NazoozaTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		670E7CF42448C5C9001586B6 = {
+			isa = PBXGroup;
+			children = (
+				670E7CFF2448C5C9001586B6 /* Nazooza */,
+				670E7D162448C5CB001586B6 /* NazoozaTests */,
+				670E7D212448C5CC001586B6 /* NazoozaUITests */,
+				670E7CFE2448C5C9001586B6 /* Products */,
+				46A4F9026D7DBDADC7C385AE /* Pods */,
+				A3ED71E1588708B98C01AC7C /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		670E7CFE2448C5C9001586B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				670E7CFD2448C5C9001586B6 /* NaZOOZa deals & hotels.app */,
+				670E7D132448C5CB001586B6 /* NazoozaTests.xctest */,
+				670E7D1E2448C5CC001586B6 /* NazoozaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		670E7CFF2448C5C9001586B6 /* Nazooza */ = {
+			isa = PBXGroup;
+			children = (
+				6777A42324969E3E00220C37 /* Nazooza.entitlements */,
+				679013EC2464A00C00751BAD /* DatabaseFunctions */,
+				679013EB24649C8C00751BAD /* FirebaseAuthHelperMethods */,
+				679013D724647D5B00751BAD /* Localizable.strings */,
+				679013CC246472AB00751BAD /* ViewControllers */,
+				670E7D342448CDFA001586B6 /* Helpers */,
+				670E7D002448C5C9001586B6 /* AppDelegate.swift */,
+				670E7D022448C5C9001586B6 /* SceneDelegate.swift */,
+				6777A40A248EC11E00220C37 /* Main.storyboard */,
+				670E7D042448C5C9001586B6 /* ViewController.swift */,
+				670E7D092448C5CB001586B6 /* Assets.xcassets */,
+				670E7D0B2448C5CB001586B6 /* LaunchScreen.storyboard */,
+				670E7D0E2448C5CB001586B6 /* Info.plist */,
+				B1A2695D2AE266A90034D5CF /* תנאי שימוש גולשים_ז.pdf */,
+				B1A269612AE269250034D5CF /* Terms&Condition.docx */,
+				B10B2D6E2AEA7BC80026B6A3 /* about_us_en.txt */,
+				B10B2D7A2AEA84650026B6A3 /* about_us_hebrew.pdf */,
+				B10B2D792AEA84650026B6A3 /* about_us.pdf */,
+				B10B2D702AEA7BC90026B6A3 /* about_us_hebrew.txt */,
+				B1A269632AE26A660034D5CF /* visitor_terms.pdf */,
+				67AAC52824CF634A0013999E /* GoogleService-Info.plist */,
+			);
+			path = Nazooza;
+			sourceTree = "<group>";
+		};
+		670E7D162448C5CB001586B6 /* NazoozaTests */ = {
+			isa = PBXGroup;
+			children = (
+				670E7D172448C5CB001586B6 /* NazoozaTests.swift */,
+				670E7D192448C5CB001586B6 /* Info.plist */,
+				67AAC52524CA13320013999E /* InfoPlist.strings */,
+			);
+			path = NazoozaTests;
+			sourceTree = "<group>";
+		};
+		670E7D212448C5CC001586B6 /* NazoozaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				670E7D222448C5CC001586B6 /* NazoozaUITests.swift */,
+				670E7D242448C5CC001586B6 /* Info.plist */,
+			);
+			path = NazoozaUITests;
+			sourceTree = "<group>";
+		};
+		670E7D342448CDFA001586B6 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				67A4CE8F247AF8B0008E883A /* TranslateFromDb.swift */,
+				6780283B2473134600EE4F17 /* NumberExtensions.swift */,
+				679013E62464923A00751BAD /* Utils.swift */,
+				679013E42464914300751BAD /* MyColours.swift */,
+				670E7D372448DBAA001586B6 /* MyConstants.swift */,
+				6780282C2471CA2500EE4F17 /* CountryList.swift */,
+				678028322471DA8900EE4F17 /* UserDefaultsHelper.swift */,
+				67A4CE8D2476FDB2008E883A /* MyExtensions.swift */,
+				67A4CEA1247D9947008E883A /* DisplayTextHelpers.swift */,
+				67CB9BBB2486C7B600BCE81C /* AlertHelper.swift */,
+				67CB9BBF24897E8300BCE81C /* ContentsSizedTableView.swift */,
+				6777A4122491412D00220C37 /* GetDealsMethods.swift */,
+				6749C3C124A267BE00A3141F /* IsraelCityList.swift */,
+				6749C3C324A268D800A3141F /* RequestCities.swift */,
+				6749C3C524A3AFD400A3141F /* Reachability.swift */,
+				67621FB224E9AC7E00F283BE /* LoadingOverlay.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		67341CD724844C8C001274C3 /* MainPage */ = {
+			isa = PBXGroup;
+			children = (
+				678028352473001600EE4F17 /* MainDealsViewController.swift */,
+				67802837247300AD00EE4F17 /* NazoozaDetailsCell.swift */,
+				67802839247308B400EE4F17 /* NazoozaTitleCell.swift */,
+				675FFFAF2475A5990085F611 /* DealTableViewCell.swift */,
+			);
+			path = MainPage;
+			sourceTree = "<group>";
+		};
+		6749C3AF249BA0F000A3141F /* LogIn */ = {
+			isa = PBXGroup;
+			children = (
+				6749C3B0249BA11900A3141F /* AgentLogInViewController.swift */,
+				6749C3B2249BA8B400A3141F /* AgentSignUpViewController.swift */,
+			);
+			path = LogIn;
+			sourceTree = "<group>";
+		};
+		6749C3B4249BBC1E00A3141F /* AgentTools */ = {
+			isa = PBXGroup;
+			children = (
+				6749C3B7249C996C00A3141F /* AgentMethods.swift */,
+				6749C3B5249BBC2C00A3141F /* AgentDatabaseFunctions.swift */,
+				6749C3B924A11E4F00A3141F /* AgentPayments.swift */,
+			);
+			name = AgentTools;
+			path = ../../..;
+			sourceTree = "<group>";
+		};
+		6749C3C724A3B9BA00A3141F /* Purchases */ = {
+			isa = PBXGroup;
+			children = (
+				6749C3C824A3B9E100A3141F /* PurchaseViewController.swift */,
+				67AAC52F24D091900013999E /* IAPMethods.swift */,
+			);
+			path = Purchases;
+			sourceTree = "<group>";
+		};
+		6777A400248D88B400220C37 /* GetDealsViewController */ = {
+			isa = PBXGroup;
+			children = (
+				6777A401248D88ED00220C37 /* GetDealsViewController.swift */,
+				6777A403248D89DE00220C37 /* FilterDeals.swift */,
+			);
+			path = GetDealsViewController;
+			sourceTree = "<group>";
+		};
+		6777A4202492B16100220C37 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				6777A41E2492AF0600220C37 /* NotificationsViewController.swift */,
+				6777A4212492C48D00220C37 /* TopicSubscription.swift */,
+				6749C3BB24A1360800A3141F /* NotificationSender.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		6777A42424992A8300220C37 /* AgentArea */ = {
+			isa = PBXGroup;
+			children = (
+				6749C3C724A3B9BA00A3141F /* Purchases */,
+				6749C3B4249BBC1E00A3141F /* AgentTools */,
+				6749C3AF249BA0F000A3141F /* LogIn */,
+				6777A432249952BE00220C37 /* UploadNewDeal */,
+				6777A4292499322900220C37 /* PersonalDetails */,
+				6777A42524992AA800220C37 /* AgentHomePageViewController.swift */,
+			);
+			path = AgentArea;
+			sourceTree = "<group>";
+		};
+		6777A4292499322900220C37 /* PersonalDetails */ = {
+			isa = PBXGroup;
+			children = (
+				6777A42724992F5A00220C37 /* PersonalDetailsAgentsViewController.swift */,
+				6777A42A2499325500220C37 /* AgentDetailsCell.swift */,
+				6777A42C2499327900220C37 /* AgentFieldCell.swift */,
+				6777A42E2499329100220C37 /* AgentLogoCell.swift */,
+			);
+			path = PersonalDetails;
+			sourceTree = "<group>";
+		};
+		6777A432249952BE00220C37 /* UploadNewDeal */ = {
+			isa = PBXGroup;
+			children = (
+				6777A430249952B300220C37 /* UploadNewDealViewController.swift */,
+				6777A43324995B7800220C37 /* DealFieldCellLabel.swift */,
+				6777A435249A8F1B00220C37 /* TextViewDealCell.swift */,
+				6777A437249A9E7800220C37 /* TextViewDealCellWithTitle.swift */,
+				6777A439249AB7F200220C37 /* SaturdayFlightsCell.swift */,
+				6749C3AD249B97F800A3141F /* UploadPictureOfDealTableViewCell.swift */,
+			);
+			path = UploadNewDeal;
+			sourceTree = "<group>";
+		};
+		6780282E2471CB7700EE4F17 /* ChooseCountry */ = {
+			isa = PBXGroup;
+			children = (
+				6780282A2471C86A00EE4F17 /* ChooseCountryViewController.swift */,
+				6780282F2471CB9400EE4F17 /* ChooseCountryCellTableViewCell.swift */,
+				6749C3BD24A264F600A3141F /* ChooseCityViewController.swift */,
+				6749C3BF24A2651500A3141F /* ChooseCityTableViewCell.swift */,
+			);
+			path = ChooseCountry;
+			sourceTree = "<group>";
+		};
+		678028312471D50100EE4F17 /* SettingUpViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				679013E2246490B300751BAD /* DepartureCountryViewController.swift */,
+				679013CF2464730100751BAD /* UsersTermsConditionsViewController.swift */,
+				679013CD246472CE00751BAD /* SplashScreenViewController.swift */,
+			);
+			path = SettingUpViewControllers;
+			sourceTree = "<group>";
+		};
+		678028342472FFEF00EE4F17 /* DealsViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				6777A400248D88B400220C37 /* GetDealsViewController */,
+				67341CD724844C8C001274C3 /* MainPage */,
+				67A4CE9E247D78C9008E883A /* DealViewController */,
+				6777A3FE248D87B800220C37 /* TabBarMainViewController.swift */,
+			);
+			path = DealsViewControllers;
+			sourceTree = "<group>";
+		};
+		679013CC246472AB00751BAD /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				6777A42424992A8300220C37 /* AgentArea */,
+				6777A4202492B16100220C37 /* Notifications */,
+				67CB9BB024856AB600BCE81C /* FilterViewController */,
+				678028342472FFEF00EE4F17 /* DealsViewControllers */,
+				678028312471D50100EE4F17 /* SettingUpViewControllers */,
+				6780282E2471CB7700EE4F17 /* ChooseCountry */,
+				6777A416249143F600220C37 /* EmailSignUpViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		679013EB24649C8C00751BAD /* FirebaseAuthHelperMethods */ = {
+			isa = PBXGroup;
+			children = (
+				67A0F8032474763B00483AE7 /* Deal.swift */,
+				670E7D352448CE15001586B6 /* AuthFirebaseHelper.swift */,
+			);
+			path = FirebaseAuthHelperMethods;
+			sourceTree = "<group>";
+		};
+		679013EC2464A00C00751BAD /* DatabaseFunctions */ = {
+			isa = PBXGroup;
+			children = (
+				670E7D392448DCDF001586B6 /* ReadDatabaseFunctions.swift */,
+				679013ED2464A03C00751BAD /* DatabaseConstants.swift */,
+				6780283D2473210100EE4F17 /* Agent.swift */,
+				6777A40E24900FCB00220C37 /* WriteDatabaseFunctions.swift */,
+				6777A41A24915B5C00220C37 /* RealtimeDatabaseFunctions.swift */,
+			);
+			path = DatabaseFunctions;
+			sourceTree = "<group>";
+		};
+		67A4CE9E247D78C9008E883A /* DealViewController */ = {
+			isa = PBXGroup;
+			children = (
+				67341CDB24844CCC001274C3 /* DealPictureCollectionViewCell.swift */,
+				67A4CE9C247C5AFF008E883A /* BubbleCollectionViewCell.swift */,
+				67A4CE9F247D8496008E883A /* DynamicHeightCollectionView.swift */,
+				67A4CE91247B020E008E883A /* DealViewController.swift */,
+				67A4CEA3247DA338008E883A /* ActualGradientButton.swift */,
+			);
+			path = DealViewController;
+			sourceTree = "<group>";
+		};
+		67CB9BB024856AB600BCE81C /* FilterViewController */ = {
+			isa = PBXGroup;
+			children = (
+				67CB9BB324856B7C00BCE81C /* FiltersViewController.swift */,
+				67CB9BB524857F0A00BCE81C /* FilterItem.swift */,
+				67CB9BB72485847E00BCE81C /* FilterHelperMethods.swift */,
+				67CB9BB92485866400BCE81C /* FilterItemTableTableViewCell.swift */,
+				67CB9BBD2486DE2800BCE81C /* MultipleSelectionViewController.swift */,
+			);
+			path = FilterViewController;
+			sourceTree = "<group>";
+		};
+		A3ED71E1588708B98C01AC7C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F335C6EF18B0A153DC0237F0 /* Pods_Nazooza.framework */,
+				42D8DA7CBFA882F499FDC29D /* Pods_Nazooza_NazoozaUITests.framework */,
+				61E52C962F857D2B0DF9F475 /* Pods_NazoozaTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		670E7CFC2448C5C9001586B6 /* Nazooza */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 670E7D272448C5CC001586B6 /* Build configuration list for PBXNativeTarget "Nazooza" */;
+			buildPhases = (
+				8E4973D06B436CEB4A29324E /* [CP] Check Pods Manifest.lock */,
+				670E7CF92448C5C9001586B6 /* Sources */,
+				670E7CFA2448C5C9001586B6 /* Frameworks */,
+				670E7CFB2448C5C9001586B6 /* Resources */,
+				67B9DB7A24DB1B5500A42237 /* FIrebase Crashlytics */,
+				6D114664A3DBCF574F0E7EE1 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Nazooza;
+			packageProductDependencies = (
+				67AAC52D24D08CC80013999E /* SwiftyStoreKit */,
+				B10B2D6B2AEA1D9E0026B6A3 /* SideMenu */,
+			);
+			productName = Nazooza;
+			productReference = 670E7CFD2448C5C9001586B6 /* NaZOOZa deals & hotels.app */;
+			productType = "com.apple.product-type.application";
+		};
+		670E7D122448C5CB001586B6 /* NazoozaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 670E7D2A2448C5CC001586B6 /* Build configuration list for PBXNativeTarget "NazoozaTests" */;
+			buildPhases = (
+				7438F6F5A0901B3BE2FD3162 /* [CP] Check Pods Manifest.lock */,
+				670E7D0F2448C5CB001586B6 /* Sources */,
+				670E7D102448C5CB001586B6 /* Frameworks */,
+				670E7D112448C5CB001586B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				670E7D152448C5CB001586B6 /* PBXTargetDependency */,
+			);
+			name = NazoozaTests;
+			productName = NazoozaTests;
+			productReference = 670E7D132448C5CB001586B6 /* NazoozaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		670E7D1D2448C5CC001586B6 /* NazoozaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 670E7D2D2448C5CC001586B6 /* Build configuration list for PBXNativeTarget "NazoozaUITests" */;
+			buildPhases = (
+				BFA6CB988F954719A1D7CD94 /* [CP] Check Pods Manifest.lock */,
+				670E7D1A2448C5CC001586B6 /* Sources */,
+				670E7D1B2448C5CC001586B6 /* Frameworks */,
+				670E7D1C2448C5CC001586B6 /* Resources */,
+				A886EF482293FA72762ED5BB /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				670E7D202448C5CC001586B6 /* PBXTargetDependency */,
+			);
+			name = NazoozaUITests;
+			productName = NazoozaUITests;
+			productReference = 670E7D1E2448C5CC001586B6 /* NazoozaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		670E7CF52448C5C9001586B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1140;
+				LastUpgradeCheck = 1140;
+				ORGANIZATIONNAME = Nazooza;
+				TargetAttributes = {
+					670E7CFC2448C5C9001586B6 = {
+						CreatedOnToolsVersion = 11.4.1;
+					};
+					670E7D122448C5CB001586B6 = {
+						CreatedOnToolsVersion = 11.4.1;
+						TestTargetID = 670E7CFC2448C5C9001586B6;
+					};
+					670E7D1D2448C5CC001586B6 = {
+						CreatedOnToolsVersion = 11.4.1;
+						TestTargetID = 670E7CFC2448C5C9001586B6;
+					};
+				};
+			};
+			buildConfigurationList = 670E7CF82448C5C9001586B6 /* Build configuration list for PBXProject "Nazooza" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				he,
+			);
+			mainGroup = 670E7CF42448C5C9001586B6;
+			packageReferences = (
+				67AAC52C24D08CC80013999E /* XCRemoteSwiftPackageReference "SwiftyStoreKit" */,
+				B10B2D6A2AEA1D9E0026B6A3 /* XCRemoteSwiftPackageReference "SideMenu" */,
+			);
+			productRefGroup = 670E7CFE2448C5C9001586B6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				670E7CFC2448C5C9001586B6 /* Nazooza */,
+				670E7D122448C5CB001586B6 /* NazoozaTests */,
+				670E7D1D2448C5CC001586B6 /* NazoozaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		670E7CFB2448C5C9001586B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				679013D524647D5B00751BAD /* Localizable.strings in Resources */,
+				B1A269642AE26A660034D5CF /* visitor_terms.pdf in Resources */,
+				B10B2D722AEA7BC90026B6A3 /* about_us_en.txt in Resources */,
+				67AAC52724CA176D0013999E /* InfoPlist.strings in Resources */,
+				670E7D0D2448C5CB001586B6 /* LaunchScreen.storyboard in Resources */,
+				B10B2D742AEA7BC90026B6A3 /* about_us_hebrew.txt in Resources */,
+				B10B2D7B2AEA84650026B6A3 /* about_us.pdf in Resources */,
+				B1A2695F2AE266AA0034D5CF /* תנאי שימוש גולשים_ז.pdf in Resources */,
+				6777A40B248EC11E00220C37 /* Main.storyboard in Resources */,
+				670E7D0A2448C5CB001586B6 /* Assets.xcassets in Resources */,
+				B10B2D7C2AEA84650026B6A3 /* about_us_hebrew.pdf in Resources */,
+				B1A269622AE269260034D5CF /* Terms&Condition.docx in Resources */,
+				67AAC52924CF634A0013999E /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		670E7D112448C5CB001586B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67AAC52324CA13320013999E /* InfoPlist.strings in Resources */,
+				6777A40C248EC11E00220C37 /* Main.storyboard in Resources */,
+				67AAC52A24CF634A0013999E /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		670E7D1C2448C5CC001586B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6777A40D248EC11E00220C37 /* Main.storyboard in Resources */,
+				67AAC52B24CF634A0013999E /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		67B9DB7A24DB1B5500A42237 /* FIrebase Crashlytics */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "FIrebase Crashlytics";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${PODS_ROOT}/FirebaseCrashlytics/run\"\n";
+		};
+		6D114664A3DBCF574F0E7EE1 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7438F6F5A0901B3BE2FD3162 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-NazoozaTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8E4973D06B436CEB4A29324E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Nazooza-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A886EF482293FA72762ED5BB /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BFA6CB988F954719A1D7CD94 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Nazooza-NazoozaUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		670E7CF92448C5C9001586B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6777A42624992AA800220C37 /* AgentHomePageViewController.swift in Sources */,
+				6780283E2473210100EE4F17 /* Agent.swift in Sources */,
+				6780282B2471C86A00EE4F17 /* ChooseCountryViewController.swift in Sources */,
+				6777A404248D89DE00220C37 /* FilterDeals.swift in Sources */,
+				67CB9BB82485847E00BCE81C /* FilterHelperMethods.swift in Sources */,
+				670E7D3A2448DCDF001586B6 /* ReadDatabaseFunctions.swift in Sources */,
+				6749C3AE249B97F800A3141F /* UploadPictureOfDealTableViewCell.swift in Sources */,
+				6777A42B2499325500220C37 /* AgentDetailsCell.swift in Sources */,
+				67CB9BB624857F0A00BCE81C /* FilterItem.swift in Sources */,
+				6749C3C024A2651500A3141F /* ChooseCityTableViewCell.swift in Sources */,
+				6777A43A249AB7F200220C37 /* SaturdayFlightsCell.swift in Sources */,
+				67A4CE8E2476FDB2008E883A /* MyExtensions.swift in Sources */,
+				679013EE2464A03C00751BAD /* DatabaseConstants.swift in Sources */,
+				678028362473001600EE4F17 /* MainDealsViewController.swift in Sources */,
+				679013D02464730100751BAD /* UsersTermsConditionsViewController.swift in Sources */,
+				670E7D052448C5C9001586B6 /* ViewController.swift in Sources */,
+				67A4CEA2247D9947008E883A /* DisplayTextHelpers.swift in Sources */,
+				6749C3BA24A11E4F00A3141F /* AgentPayments.swift in Sources */,
+				6777A4222492C48D00220C37 /* TopicSubscription.swift in Sources */,
+				67CB9BC024897E8300BCE81C /* ContentsSizedTableView.swift in Sources */,
+				6777A436249A8F1B00220C37 /* TextViewDealCell.swift in Sources */,
+				6749C3B1249BA11900A3141F /* AgentLogInViewController.swift in Sources */,
+				67A4CEA4247DA338008E883A /* ActualGradientButton.swift in Sources */,
+				679013CE246472CE00751BAD /* SplashScreenViewController.swift in Sources */,
+				6777A42F2499329100220C37 /* AgentLogoCell.swift in Sources */,
+				6777A41B24915B5C00220C37 /* RealtimeDatabaseFunctions.swift in Sources */,
+				6749C3B8249C996C00A3141F /* AgentMethods.swift in Sources */,
+				678028302471CB9400EE4F17 /* ChooseCountryCellTableViewCell.swift in Sources */,
+				67AAC53024D091900013999E /* IAPMethods.swift in Sources */,
+				6777A438249A9E7800220C37 /* TextViewDealCellWithTitle.swift in Sources */,
+				6749C3B6249BBC2C00A3141F /* AgentDatabaseFunctions.swift in Sources */,
+				6777A41F2492AF0600220C37 /* NotificationsViewController.swift in Sources */,
+				6777A402248D88ED00220C37 /* GetDealsViewController.swift in Sources */,
+				67A4CE90247AF8B0008E883A /* TranslateFromDb.swift in Sources */,
+				67CB9BBE2486DE2800BCE81C /* MultipleSelectionViewController.swift in Sources */,
+				67A4CE9D247C5AFF008E883A /* BubbleCollectionViewCell.swift in Sources */,
+				6777A431249952B300220C37 /* UploadNewDealViewController.swift in Sources */,
+				6749C3C424A268D800A3141F /* RequestCities.swift in Sources */,
+				67CB9BB424856B7C00BCE81C /* FiltersViewController.swift in Sources */,
+				6749C3C624A3AFD400A3141F /* Reachability.swift in Sources */,
+				6780283A247308B400EE4F17 /* NazoozaTitleCell.swift in Sources */,
+				6749C3B3249BA8B400A3141F /* AgentSignUpViewController.swift in Sources */,
+				67A4CE92247B020E008E883A /* DealViewController.swift in Sources */,
+				67341CDC24844CCC001274C3 /* DealPictureCollectionViewCell.swift in Sources */,
+				670E7D382448DBAA001586B6 /* MyConstants.swift in Sources */,
+				670E7D012448C5C9001586B6 /* AppDelegate.swift in Sources */,
+				6749C3C924A3B9E100A3141F /* PurchaseViewController.swift in Sources */,
+				6777A42D2499327900220C37 /* AgentFieldCell.swift in Sources */,
+				6749C3C224A267BE00A3141F /* IsraelCityList.swift in Sources */,
+				670E7D362448CE15001586B6 /* AuthFirebaseHelper.swift in Sources */,
+				67A0F8042474763B00483AE7 /* Deal.swift in Sources */,
+				67CB9BBC2486C7B600BCE81C /* AlertHelper.swift in Sources */,
+				6780283C2473134600EE4F17 /* NumberExtensions.swift in Sources */,
+				67CB9BBA2485866400BCE81C /* FilterItemTableTableViewCell.swift in Sources */,
+				675FFFB02475A5990085F611 /* DealTableViewCell.swift in Sources */,
+				6777A40F24900FCB00220C37 /* WriteDatabaseFunctions.swift in Sources */,
+				679013E72464923A00751BAD /* Utils.swift in Sources */,
+				6749C3BE24A264F600A3141F /* ChooseCityViewController.swift in Sources */,
+				678028332471DA8900EE4F17 /* UserDefaultsHelper.swift in Sources */,
+				67802838247300AD00EE4F17 /* NazoozaDetailsCell.swift in Sources */,
+				6780282D2471CA2600EE4F17 /* CountryList.swift in Sources */,
+				670E7D032448C5C9001586B6 /* SceneDelegate.swift in Sources */,
+				679013E3246490B300751BAD /* DepartureCountryViewController.swift in Sources */,
+				6777A417249143F600220C37 /* EmailSignUpViewController.swift in Sources */,
+				6777A42824992F5A00220C37 /* PersonalDetailsAgentsViewController.swift in Sources */,
+				679013E52464914300751BAD /* MyColours.swift in Sources */,
+				6749C3BC24A1360800A3141F /* NotificationSender.swift in Sources */,
+				67A4CEA0247D8496008E883A /* DynamicHeightCollectionView.swift in Sources */,
+				6777A3FF248D87B800220C37 /* TabBarMainViewController.swift in Sources */,
+				6777A4132491412D00220C37 /* GetDealsMethods.swift in Sources */,
+				6777A43424995B7800220C37 /* DealFieldCellLabel.swift in Sources */,
+				67621FB324E9AC7E00F283BE /* LoadingOverlay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		670E7D0F2448C5CB001586B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				670E7D182448C5CB001586B6 /* NazoozaTests.swift in Sources */,
+				67AAC53124D091900013999E /* IAPMethods.swift in Sources */,
+				6777A4142491412D00220C37 /* GetDealsMethods.swift in Sources */,
+				67341CE2248450DE001274C3 /* DealPictureCollectionViewCell.swift in Sources */,
+				6777A41C24915B5C00220C37 /* RealtimeDatabaseFunctions.swift in Sources */,
+				6777A41024900FCB00220C37 /* WriteDatabaseFunctions.swift in Sources */,
+				6777A418249143F600220C37 /* EmailSignUpViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		670E7D1A2448C5CC001586B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				670E7D232448C5CC001586B6 /* NazoozaUITests.swift in Sources */,
+				67AAC53224D091900013999E /* IAPMethods.swift in Sources */,
+				6777A4152491412D00220C37 /* GetDealsMethods.swift in Sources */,
+				67341CE1248450DD001274C3 /* DealPictureCollectionViewCell.swift in Sources */,
+				6777A41D24915B5C00220C37 /* RealtimeDatabaseFunctions.swift in Sources */,
+				6777A41124900FCB00220C37 /* WriteDatabaseFunctions.swift in Sources */,
+				6777A419249143F600220C37 /* EmailSignUpViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		670E7D152448C5CB001586B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 670E7CFC2448C5C9001586B6 /* Nazooza */;
+			targetProxy = 670E7D142448C5CB001586B6 /* PBXContainerItemProxy */;
+		};
+		670E7D202448C5CC001586B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 670E7CFC2448C5C9001586B6 /* Nazooza */;
+			targetProxy = 670E7D1F2448C5CC001586B6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		670E7D0B2448C5CB001586B6 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				670E7D0C2448C5CB001586B6 /* Base */,
+				679013D224647A3800751BAD /* he */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		679013D724647D5B00751BAD /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				679013D624647D5B00751BAD /* en */,
+				679013D824647D6300751BAD /* he */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		67AAC52524CA13320013999E /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				67AAC52424CA13320013999E /* en */,
+				67AAC52624CA133A0013999E /* he */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		670E7D252448C5CC001586B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		670E7D262448C5CC001586B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		670E7D282448C5CC001586B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1446A89CB5A9F1192AD5A90B /* Pods-Nazooza.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Nazooza/Nazooza.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8L473S97BQ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = "";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SRCROOT)",
+					"$(inherited)",
+					"$(PROJECT_DIR)/Pods",
+				);
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = Nazooza/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = Travel.Nazooza.Deals;
+				PRODUCT_NAME = "NaZOOZa deals & hotels";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		670E7D292448C5CC001586B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB1825A51B0B513D88710C5F /* Pods-Nazooza.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Nazooza/Nazooza.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8L473S97BQ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXCLUDED_ARCHS = "";
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = Nazooza/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3;
+				PRODUCT_BUNDLE_IDENTIFIER = Travel.Nazooza.Deals;
+				PRODUCT_NAME = "NaZOOZa deals & hotels";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		670E7D2B2448C5CC001586B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3AEE35FFC4E5BB950C0AD937 /* Pods-NazoozaTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 4KVKXYKN59;
+				INFOPLIST_FILE = NazoozaTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Travel.NazoozaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nazooza.app/Nazooza";
+			};
+			name = Debug;
+		};
+		670E7D2C2448C5CC001586B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AE3CBCBF2FCCA21961E0FF6B /* Pods-NazoozaTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 4KVKXYKN59;
+				INFOPLIST_FILE = NazoozaTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Travel.NazoozaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nazooza.app/Nazooza";
+			};
+			name = Release;
+		};
+		670E7D2E2448C5CC001586B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5637B2CBF9D3FFCB25883D91 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 8L473S97BQ;
+				INFOPLIST_FILE = NazoozaUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Travel.NazoozaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Nazooza;
+			};
+			name = Debug;
+		};
+		670E7D2F2448C5CC001586B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B766F5D5B79A1E7F8ACC3F98 /* Pods-Nazooza-NazoozaUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 8L473S97BQ;
+				INFOPLIST_FILE = NazoozaUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = Travel.NazoozaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Nazooza;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		670E7CF82448C5C9001586B6 /* Build configuration list for PBXProject "Nazooza" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				670E7D252448C5CC001586B6 /* Debug */,
+				670E7D262448C5CC001586B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		670E7D272448C5CC001586B6 /* Build configuration list for PBXNativeTarget "Nazooza" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				670E7D282448C5CC001586B6 /* Debug */,
+				670E7D292448C5CC001586B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		670E7D2A2448C5CC001586B6 /* Build configuration list for PBXNativeTarget "NazoozaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				670E7D2B2448C5CC001586B6 /* Debug */,
+				670E7D2C2448C5CC001586B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		670E7D2D2448C5CC001586B6 /* Build configuration list for PBXNativeTarget "NazoozaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				670E7D2E2448C5CC001586B6 /* Debug */,
+				670E7D2F2448C5CC001586B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		67AAC52C24D08CC80013999E /* XCRemoteSwiftPackageReference "SwiftyStoreKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bizz84/SwiftyStoreKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.16.1;
+			};
+		};
+		B10B2D6A2AEA1D9E0026B6A3 /* XCRemoteSwiftPackageReference "SideMenu" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/jonkykong/SideMenu.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		67AAC52D24D08CC80013999E /* SwiftyStoreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 67AAC52C24D08CC80013999E /* XCRemoteSwiftPackageReference "SwiftyStoreKit" */;
+			productName = SwiftyStoreKit;
+		};
+		B10B2D6B2AEA1D9E0026B6A3 /* SideMenu */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B10B2D6A2AEA1D9E0026B6A3 /* XCRemoteSwiftPackageReference "SideMenu" */;
+			productName = SideMenu;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 670E7CF52448C5C9001586B6 /* Project object */;
+}

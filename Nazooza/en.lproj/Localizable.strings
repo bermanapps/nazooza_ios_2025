@@ -1,0 +1,339 @@
+/* 
+  Localizable.strings
+  Nazooza
+
+  Created by Reuven Berman on 07/05/2020.
+  Copyright © 2020 Nazooza. All rights reserved.
+*/
+
+
+"app_name" = "NaZOOZa";
+"navigation_drawer_open" = "Open navigation drawer";
+"navigation_drawer_close" = "Close navigation drawer";
+"nav_header_desc" = "Navigation header";
+"action_settings" = "Settings";
+"menu_home" = "Home";
+"menu_gallery" = "Gallery";
+"menu_slideshow" = "Slideshow";
+"menu_tools" = "Tools";
+"menu_share" = "Share";
+"upload" = "Upload";
+
+"menu_send" = "Send";
+"Nazooza" = "NaZOOZa";
+"title_activity_agent_sign_up" = "AgentSignUp";
+"title_activity_upload_new_deal" = "UploadNewDealActivity";
+"title_activity_agents_personal_details" = "AgentsPersonalDetailsActivity";
+"title_activity_agent_home_page" = "AgentHomePage";
+"title_activity_filters" = "FiltersActivity";
+"title_activity_agent_sign_in" = "AgentSignInActivity";
+"title_activity_about_us" = "AboutUsActivity";
+"title_activity_select_country" = "SelectCountryActivity";
+"title_activity_splash_screen" = "SplashScreenActivity";
+"title_activity_departure_country" = "DepartureCountryActivity";
+"title_activity_purchases" = "PurchasesActivity";
+
+"nav_header_title" = "Deals app";
+
+"nav_header_subtitle" = "Connecting between thousands of agents and customers every day";
+"agents" = "Agents";
+"email" = "Email";
+"password" = "Password";
+"create_account" = "Create account";
+"six_character_password" = "Password must include 6 characters";
+"no_connection" = "No connection";
+"error" = "Error";
+"back_to_deals" = "Back to deals.";
+"join" = "Join";
+
+"email_sent_to_reset_password" = "Email sent to reset password";
+
+
+"new_deal" = "New deal";
+
+"agents_personal_details" = "Personal details";
+"company_name" = "Company name (11 characters will appear)";
+"first_name" = "First name";
+"family_name" = "Last name";
+"address" = "Address";
+"twitter" = "Twitter";
+"facebook" = "Facebook";
+"instagram" = "Instagram";
+"cell_phone" = "Cell phone";
+"landline" = "Landline";
+"save" = "Save";
+"red_fields_mandidary" = "Red fields = Mandatory";
+
+"agents_home_page" = "Agents home page";
+"upload_new_deal" = "Upload new deal";
+"account_details" = "My account";
+"changes_saved" = "Changes saved";
+"choose_country" = "Choose destination country";
+"choose_city" = "Choose city";
+"price_per_person" = "Price per person";
+"phone_number_to_display" = "Phone number to display";
+"free_text" = "Free text";
+"family_composition" = "Family Composition";
+"family" = "Family";
+"couple" = "Couple";
+"adults_only" = "Adults only";
+"january" = "January";
+"type" = "Type";
+"day_of_weak" = "Day of week";
+"city_tour" = "City tour";
+"sunbathing" = "Sunbathing";
+"midweek" = "Midweek";
+"weekend" = "Weekend";
+"kosher" = "Kosher";
+
+"water_attraction" = "Water attraction";
+"upload_successful" = "Upload successful";
+"choose_logo" = "Choose logo";
+"sign_out" = "Sign out";
+"agent_number" = "Agent: ";
+"february" = "February";
+"march" = "March";
+"april" = "April";
+"may" = "May";
+"june" = "June";
+"july" = "July";
+"august" = "August";
+"september" = "September";
+"october" = "October";
+"november" = "November";
+"december" = "December";
+"filters" = "Filters";
+"back_to_deals" = "Back to deals";
+
+
+"choose_the_filters_you_want" = "Choose your desired filters";
+"choose_picture_1" = "Click here to upload image 1";
+"choose_picture_2" = "Click here to upload image 2";
+"choose_picture_3" = "Click here to upload image 3";
+"back" = "Back";
+"read_more" = "Read more";
+"cancel" = "Cancel";
+"total_profit" = "Income for agents: 13,435₪";
+"shekel_short" = "₪";
+"confirm_upload" =  "Are you sure you wish to upload the deal? The deal cannot be editted after upload.";
+"sign_in" = "Sign in";
+"or" = "or";
+"log_into_account" = "Log in";
+"no_email_entered" = "No email entered";
+"password_not_correct" = "Password error";
+"authertication_failed" = "Authentication failed";
+"forgot_password" = "Forgot password";
+"please_enter_email" = "Please enter email";
+"email_sent" = "Email sent";
+"missing_fields" = "Missing fields";
+"title_activity_user_terms" = "UserTermsActivity";
+
+"terms_conditions" = "Terms and conditions";
+
+"full_terms_conditions_user" = "visitor_terms";
+
+"i_accpect_terms_conditions" = "I read and accept the terms and conditions";
+"take_me_to_the_deals" = "Take me to the deals";
+"to_continue_check_box" = "To continue, you must accept the terms";
+"accept" = "Accept";
+"accept_terms" = "Accept the terms";
+
+"search" = "Search";
+"settings" = "Settings";
+"about_us" = "About us";
+"expiry_date" = "Expiry date";
+"subscribe_to_list" = "It looks like you did not yet sign up, enter your email to subscribe";
+"send" = "Send";
+
+"departure_country" = "Departure country";
+"edit" = "Edit";
+"please_choose_departure_country" = "Your departure country:";
+"welcome" = "Welcome";
+"change" = "Change";
+"change_departure_country" = "Change departure country";
+"no_expiry_date_entered" = "Choose expiry date";
+"download_app" = "Download the app";
+"download_app_android" = "Download to android";
+"deals" = "Deals";
+"join_as_agent" = "Join as agent";
+"change_languague" = "Language";
+"nazooza_app_text" = "World renowned deals app";
+"nazooza_app_text_subtitle" = "Connecting between thousands of agents and customers every day";
+"nazooza_app_text_short" = "Deals app\nWorld renowned";
+"title_activity_deal" = "DealActivity";
+"phone_too_long" = "Phone number entered too long";
+"no_email" = "No account registered with this email";
+"change_departure_country" = "Change departure country";
+"share" = "Share";
+"report" = "Report";
+"departure_intro" = "Before you begin packing, start by choosing a departure country, from which you will leave on your next holiday.";
+
+"for_months" = "For months:";
+"total_deals" = "Total deals";
+"total_interests" = "Interests";
+"exceeded_upload_deals_limit" = "You have passed maximum deals you can upload today";
+"agent_area" = "Agents area";
+"currency" = "Currency";
+"choose_currency" = "Choose currency";
+"missing_country" = "Missing country";
+"missing_city" = "Missing city";
+"missing_price" = "Missing price";
+"missing_currency" = "Missing currency";
+"missing_phonenumber" = "Missing phone number";
+"select_at_least_one_month" = "Select at least one month";
+"missing_composition" = "Missing composition";
+"missing_free_text" = "Missing free text";
+"missing_type" = "Missing type";
+"missing_day_of_week" = "Missing day of week";
+"upload_without_pics" = "Upload without pictures";
+"no_pictures_uploaded" = "No pictures uploaded";
+"its_reccommened_to_upload_pictures_to_increase_interest" = "It is recommended to upload pictures";
+"continue_without_pictures" = "Continue without pictures";
+"please_fill_out_fields" = "Please fill out missing fields";
+"total_deals_published" = "Total deals published:";
+"total_holidays_sold" = "Total holidays sold:";
+"income_for_agents" = "Income for agents:";
+"shekel" = "NIS - Israeli Shekel";
+"dollar" = "USD - American Dollar";
+"euro" = "EUR - Euro";
+
+"shekel_short_abv" = "NIS";
+"dollar_short_abv" = "USD";
+"euro_short_abv" = "EUR";
+
+
+"channel_name" = "nazooza_channel";
+"channel_description" = "Deals Channel";
+"title_activity_notifications" = "NotificationsActivity";
+"notifications" = "Notifications";
+
+"not_chosen" = "Not chosen";
+"restore" = "Restore";
+
+"please_wait" = "Please wait.";
+
+
+"continues" = "Continue";
+"all_notifications" = "All notifications";
+"country_according_to_filter" = "Country according to filter";
+"turn_off_all_notifications" = "Turn off all notifications";
+"only_notified_with_deals_from_your_selected_departure_country" = "You only receive notifications of deals from your selected departure country";
+"no_country_selected_in_filters" = "You have to selected a country in the filter";
+"no_country_selected_in_filters_detailed" = "In order to receive notifications of one country, you first must set up a country filter";
+"title_activity_filters_list" = "FiltersListActivity";
+"yes" = "Yes";
+"no_country_selected" = "No country selected.";
+"price" = "Price";
+"choose_months" = "Choose months";
+"months" = "Months";
+
+"per_month" = "per month";
+
+"details_of_the_deal" = "Deal details";
+"details_of_the_deal_explanation" = "Write the details of the deal, name of the hotel, city, country, dates, prices including children, description of the hotel.";
+"email_verification" = "Email verification";
+"email_sent_please_verify" = "Email sent, please check your email to verify your account";
+"i_have_verified" = "I have verified";
+"email_not_verified" = "Email not verified";
+"agent_detail_not_entered" = "Agent details not entered";
+
+"email_not_valid" = "Email not valid";
+
+
+"email_not_verified_try_log_in_again" = "Email not verified. Try log in again with your email.";
+
+
+"full_terms_conditions_agent" = "Agents terms and conditions";
+"home_page" = "Home page";
+"filter_deals" = "Filter deals";
+"phone_notifications" = "Phone notifications";
+"customer_recomendations" = "Customer recommendations";
+"terms_of_use" = "Terms of use";
+"contact_us" = "Contact us";
+"hotel" = "Hotel";
+"hostel" = "Hostel";
+"kibbutz" = "Kibbutz";
+"tzimmer" = "Tzimmer";
+"villa" = "Villa";
+"apartment" = "Apartment";
+"village" = "Village";
+"camping" = "Camping";
+"organised_trip_abroad" = "Organised trip abroad";
+"organised_trip_israel" = "Organised trip in Israel";
+"sailing" = "Sailing";
+"rooms_tzimmer_per_hour" = "Rooms and tzimmer by the hour";
+"meals" = "Meals";
+"waterpark" = "Water park";
+"kosher_place" = "Kosher accommodation";
+"near_chabad" = "Near chabbad house";
+"near_kosher_restaurants" = "Near kosher restaurants";
+"sleep_only" = "Sleep only";
+"breakfast" = "Breakfast";
+"half_pensioner" = "Half pensioner";
+"full_pensioner" = "Full pensioner";
+"beach" = "Beach";
+"pool" = "Swimming pool";
+"heated_pool" = "Heated pool";
+"jacuzzi" = "Jacuzzi";
+"spa" = "Spa";
+"saturday_flights" = "Flights on Saturday";
+"choose_area" = "Choose area";
+"center" = "Center";
+"north" = "North";
+"south" = "South";
+"title_activity_choose_city" = "chooseCityActivity";
+"choose_country_first" = "Choose country";
+"meal_all_included" = "All included";
+"price_person_starts_from" = "Price per person starts from:";
+"price_person_short" = "person";
+"last_minute_deal" = "Last minute deal";
+"free_text_first_line" = "First line of text to display";
+"choose_months_multiple" = "When would you like to travel? You may choose multiple months.";
+
+"free_text_first_line_details" = "First line, recommended to include country and city, up to 17 characters.";
+
+"missing_first_line_text" = "Missing the first line field";
+"only_deals_below" = "Show all deals less than this price";
+"dont_show_saturday_flights" = "Do you want to filter flights that do not fly on Saturday?";
+"no_saturday_flights" = "No flights on Saturday";
+"deal_colon" = "Deal:";
+"filter_area" = "Do you also want to filter the area";
+"name" = "Name";
+"phone_number" = "Phone Number";
+"missing_details" = "Missing details";
+"check_out_app" = "Check out the app...";
+
+"country" = "Country";
+"city" = "City";
+
+"clear_all" = "Clear all";
+"retry" = "Retry";
+"connection_failed" = "Failed to connect to server.";
+"loading_deals" = "Loading deals";
+"deal" = "Deal";
+"agent_error_relog_in" = "Agent error. Please try again";
+"first_pic_first" = "You must upload pictures in order";
+
+"no_active_subscription" = "You have no active subscription";
+"active_subscription" = "You have an active subscription";
+
+"agent_subscription_details" = "Subscription as an agent will allow uploading 3 deals every day.\nThe subscription is monthly, and is renewed automatically, and can be cancelled at any time.\nThe subscription is subject to the terms and conditions.";
+
+"iap_small_print_one" = "A purchase of ";
+
+"iap_small_print_two" = "will be applied to your iTunes account at confirmation of purchase, and subscription automatically renews monthly, unless canceled within 24-hours before the end of the current period. Account will be charged for renewal within 24 hours prior to the end of the current period. You can cancel anytime with your iTunes account settings.\nPrivacy policy, Terms and conditions";
+"email_already_in_use" = "The email address is already in use by another account.";
+"deal_saved_success" = "The deal was successfully saved";
+"upload_image_message_indicator" = "Wait a few seconds after uploading the image for the process to finish";
+
+"couples_and_families" = "couples and families";
+"missing_country_code" = "Please enter valid country code";
+"missing_phone_number" = "Please enter valid phone number";
+"alert_phone_cant_change" = "To change a phone number, log out and register a new user";
+"whatsapp_more_info" = "I would like more information about the deal you posted on the NaZOOZa app";
+"app_share" = "For scret deals and holidya on your phone,Download the Nazzoza app";
+"delete_account" = "Delete Account";
+"delete_account_alert" = "Are you sure you want to delete this account?";
+
+
+// "app_share" = "To download the app search NaZooZa in the app store";
