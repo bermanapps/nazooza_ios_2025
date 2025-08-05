@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="iTX-Ia-zNw">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="iTX-Ia-zNw">
     <device id="retina5_5" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="Stack View standard spacing" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
@@ -844,14 +844,14 @@
                                 </searchBar>
                                 <prototypes>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="country_cell" id="hTd-wC-czu" customClass="ChooseCountryCellTableViewCell" customModule="NaZOOZa_deals___hotels" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="94" width="414" height="43.333332061767578"/>
+                                        <rect key="frame" x="0.0" y="94" width="414" height="44"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="hTd-wC-czu" id="rhX-h1-Wmn">
-                                            <rect key="frame" x="0.0" y="0.0" width="414" height="43.333332061767578"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="44"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="J9M-xP-QIt">
-                                                    <rect key="frame" x="16" y="11" width="374" height="21"/>
+                                                    <rect key="frame" x="16" y="11.000000000000002" width="374" height="21.666666666666671"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -1069,7 +1069,7 @@
                                             <rect key="frame" x="0.0" y="0.0" width="414" height="175"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
-                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="compass_image 1" translatesAutoresizingMaskIntoConstraints="NO" id="kW4-HQ-nY9">
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="compass_image" translatesAutoresizingMaskIntoConstraints="NO" id="kW4-HQ-nY9" userLabel="compass_image">
                                                     <rect key="frame" x="0.0" y="0.0" width="414" height="175"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="175" id="LKx-Xs-Phq"/>
@@ -1244,7 +1244,7 @@
                                                             </state>
                                                         </button>
                                                         <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s8N-sl-uxc">
-                                                            <rect key="frame" x="201" y="2.6666666666666679" width="25" height="27"/>
+                                                            <rect key="frame" x="201" y="3.3333333333333304" width="25" height="26.666666666666671"/>
                                                             <constraints>
                                                                 <constraint firstAttribute="width" constant="25" id="4kQ-3t-gMT"/>
                                                                 <constraint firstAttribute="height" constant="25" id="sKw-vP-bYz"/>
@@ -1925,7 +1925,7 @@
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CIQ-fF-xpx">
-                                                <rect key="frame" x="364" y="7.6666666666666679" width="40" height="42"/>
+                                                <rect key="frame" x="364" y="8.3333333333333321" width="40" height="41.666666666666671"/>
                                                 <constraints>
                                                     <constraint firstAttribute="width" constant="40" id="JXH-eQ-JKL"/>
                                                     <constraint firstAttribute="height" constant="40" id="SHu-DI-z3h"/>
@@ -2735,14 +2735,14 @@
                                 </searchBar>
                                 <prototypes>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ChooseCityTableViewCell" id="JNn-Hi-ah2" customClass="ChooseCityTableViewCell" customModule="NaZOOZa_deals___hotels" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="94" width="414" height="44"/>
+                                        <rect key="frame" x="0.0" y="94" width="414" height="43.333332061767578"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="JNn-Hi-ah2" id="9ZH-bq-KaU">
-                                            <rect key="frame" x="0.0" y="0.0" width="414" height="44"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="43.333332061767578"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3ha-D9-Yg2">
-                                                    <rect key="frame" x="16" y="11.000000000000002" width="374" height="21.666666666666671"/>
+                                                    <rect key="frame" x="16" y="11" width="374" height="21"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -2786,7 +2786,7 @@
         <image name="bell.fill" catalog="system" width="123" height="128"/>
         <image name="chevron.down" catalog="system" width="128" height="70"/>
         <image name="clear" catalog="system" width="128" height="114"/>
-        <image name="compass_image 1" width="1269" height="578"/>
+        <image name="compass_image" width="423" height="192.66667175292969"/>
         <image name="filter_tab_icon" width="25" height="25"/>
         <image name="house.fill" catalog="system" width="128" height="104"/>
         <image name="ic_cross_white.png" width="13" height="13"/>
@@ -2798,7 +2798,7 @@
         <image name="person.3" catalog="system" width="128" height="66"/>
         <image name="phone.fill" catalog="system" width="128" height="114"/>
         <image name="splash_screen_background" width="1440" height="2560"/>
-        <image name="square.and.arrow.up" catalog="system" width="108" height="128"/>
+        <image name="square.and.arrow.up" catalog="system" width="110" height="128"/>
         <image name="star.fill" catalog="system" width="128" height="116"/>
         <image name="strip_english" width="509" height="292"/>
         <image name="whatsapp_icon" width="33.333332061767578" height="33.333332061767578"/>
