@@ -6,21 +6,25 @@ target 'Nazooza' do
   use_frameworks!
 
   # Pods for Nazooza
-
-	pod 'Firebase/Analytics'
-	pod 'Firebase/Auth'
-  pod 'FirebaseUI'
-	pod 'Firebase/Firestore'
-	pod 'FirebaseFirestoreSwift'
-	pod 'ImageSlideshow', '~> 1.8.3'
-	pod 'ImageSlideshow/Alamofire'
-	pod 'AlamofireImage'
- 	pod 'INSPhotoGallery'
-	pod 'Firebase/Database'
-  	pod 'Kingfisher'
-	pod 'Firebase/Messaging'
-	pod 'Firebase/Storage'
-	pod 'Firebase/Crashlytics'
+  pod 'Firebase/Analytics'
+  pod 'Firebase/Auth'
+  pod 'FirebaseUI/Auth'
+  pod 'FirebaseUI/Database'
+  pod 'FirebaseUI/Firestore'
+  pod 'FirebaseUI/Storage'
+  pod 'FirebaseUI/Phone'
+  # ⚠️ removed plain 'FirebaseUI' to avoid pulling in Facebook unless you need it
+  pod 'Firebase/Firestore'
+  pod 'FirebaseFirestoreSwift'
+  pod 'ImageSlideshow', '~> 1.8.3'
+  pod 'ImageSlideshow/Alamofire'
+  pod 'AlamofireImage'
+  pod 'INSPhotoGallery'
+  pod 'Firebase/Database'
+  pod 'Kingfisher'
+  pod 'Firebase/Messaging'
+  pod 'Firebase/Storage'
+  pod 'Firebase/Crashlytics'
   pod 'IQKeyboardManagerSwift'
 
   post_install do |installer|
@@ -43,6 +47,14 @@ target 'Nazooza' do
             file.settings['COMPILER_FLAGS'] = flags.join(' ')
           end
         end
+      end
+    end
+
+    # ✅ Force all Pods to compile with C++17
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'c++17'
+        config.build_settings['CLANG_CXX_LIBRARY'] = 'libc++'
       end
     end
   end

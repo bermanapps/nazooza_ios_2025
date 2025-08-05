@@ -7,8 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		17CAC671D369EBFE2C0841AF /* Pods_Nazooza.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F335C6EF18B0A153DC0237F0 /* Pods_Nazooza.framework */; };
-		1BE405DFA8CAB723C24F6AF7 /* Pods_Nazooza_NazoozaUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42D8DA7CBFA882F499FDC29D /* Pods_Nazooza_NazoozaUITests.framework */; };
+		01E771087B0FC6CD881CAC46 /* Pods_Nazooza_NazoozaUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6D6BD4E1FD621EE29FA8F168 /* Pods_Nazooza_NazoozaUITests.framework */; };
 		670E7D012448C5C9001586B6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D002448C5C9001586B6 /* AppDelegate.swift */; };
 		670E7D032448C5C9001586B6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D022448C5C9001586B6 /* SceneDelegate.swift */; };
 		670E7D052448C5C9001586B6 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670E7D042448C5C9001586B6 /* ViewController.swift */; };
@@ -107,7 +106,7 @@
 		67CB9BBC2486C7B600BCE81C /* AlertHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BBB2486C7B600BCE81C /* AlertHelper.swift */; };
 		67CB9BBE2486DE2800BCE81C /* MultipleSelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BBD2486DE2800BCE81C /* MultipleSelectionViewController.swift */; };
 		67CB9BC024897E8300BCE81C /* ContentsSizedTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67CB9BBF24897E8300BCE81C /* ContentsSizedTableView.swift */; };
-		903199BC6BD1889B25751C3A /* Pods_NazoozaTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 61E52C962F857D2B0DF9F475 /* Pods_NazoozaTests.framework */; };
+		959CE4383EE748A9953763A0 /* Pods_Nazooza.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C189A68FD39E730595CFA906 /* Pods_Nazooza.framework */; };
 		B10B2D6C2AEA1D9E0026B6A3 /* SideMenu in Frameworks */ = {isa = PBXBuildFile; productRef = B10B2D6B2AEA1D9E0026B6A3 /* SideMenu */; };
 		B10B2D722AEA7BC90026B6A3 /* about_us_en.txt in Resources */ = {isa = PBXBuildFile; fileRef = B10B2D6E2AEA7BC80026B6A3 /* about_us_en.txt */; };
 		B10B2D742AEA7BC90026B6A3 /* about_us_hebrew.txt in Resources */ = {isa = PBXBuildFile; fileRef = B10B2D702AEA7BC90026B6A3 /* about_us_hebrew.txt */; };
@@ -116,6 +115,7 @@
 		B1A2695F2AE266AA0034D5CF /* תנאי שימוש גולשים_ז.pdf in Resources */ = {isa = PBXBuildFile; fileRef = B1A2695D2AE266A90034D5CF /* תנאי שימוש גולשים_ז.pdf */; };
 		B1A269622AE269260034D5CF /* Terms&Condition.docx in Resources */ = {isa = PBXBuildFile; fileRef = B1A269612AE269250034D5CF /* Terms&Condition.docx */; };
 		B1A269642AE26A660034D5CF /* visitor_terms.pdf in Resources */ = {isa = PBXBuildFile; fileRef = B1A269632AE26A660034D5CF /* visitor_terms.pdf */; };
+		E6CF41BECA0D357921A20DFB /* Pods_NazoozaTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C13FECCABF60A1A99BD9082D /* Pods_NazoozaTests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -136,11 +136,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		1446A89CB5A9F1192AD5A90B /* Pods-Nazooza.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza.debug.xcconfig"; path = "Target Support Files/Pods-Nazooza/Pods-Nazooza.debug.xcconfig"; sourceTree = "<group>"; };
-		3AEE35FFC4E5BB950C0AD937 /* Pods-NazoozaTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NazoozaTests.debug.xcconfig"; path = "Target Support Files/Pods-NazoozaTests/Pods-NazoozaTests.debug.xcconfig"; sourceTree = "<group>"; };
-		42D8DA7CBFA882F499FDC29D /* Pods_Nazooza_NazoozaUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Nazooza_NazoozaUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		5637B2CBF9D3FFCB25883D91 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza-NazoozaUITests.debug.xcconfig"; path = "Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests.debug.xcconfig"; sourceTree = "<group>"; };
-		61E52C962F857D2B0DF9F475 /* Pods_NazoozaTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NazoozaTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DDC706C341E55F0101B013D /* Pods-Nazooza-NazoozaUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza-NazoozaUITests.release.xcconfig"; path = "Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests.release.xcconfig"; sourceTree = "<group>"; };
+		237BFA88EF5DFE739307E687 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza-NazoozaUITests.debug.xcconfig"; path = "Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		23D887996CC29C8F53119021 /* Pods-Nazooza.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza.debug.xcconfig"; path = "Target Support Files/Pods-Nazooza/Pods-Nazooza.debug.xcconfig"; sourceTree = "<group>"; };
 		670E7CFD2448C5C9001586B6 /* NaZOOZa deals & hotels.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NaZOOZa deals & hotels.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		670E7D002448C5C9001586B6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		670E7D022448C5C9001586B6 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -231,7 +229,8 @@
 		67CB9BBB2486C7B600BCE81C /* AlertHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertHelper.swift; sourceTree = "<group>"; };
 		67CB9BBD2486DE2800BCE81C /* MultipleSelectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MultipleSelectionViewController.swift; path = Nazooza/ViewControllers/HelperViewControllers/MultipleSelectionViewController.swift; sourceTree = SOURCE_ROOT; };
 		67CB9BBF24897E8300BCE81C /* ContentsSizedTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentsSizedTableView.swift; sourceTree = "<group>"; };
-		AE3CBCBF2FCCA21961E0FF6B /* Pods-NazoozaTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NazoozaTests.release.xcconfig"; path = "Target Support Files/Pods-NazoozaTests/Pods-NazoozaTests.release.xcconfig"; sourceTree = "<group>"; };
+		6D6BD4E1FD621EE29FA8F168 /* Pods_Nazooza_NazoozaUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Nazooza_NazoozaUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4D51D54C98A8F9E4118108D /* Pods-NazoozaTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NazoozaTests.debug.xcconfig"; path = "Target Support Files/Pods-NazoozaTests/Pods-NazoozaTests.debug.xcconfig"; sourceTree = "<group>"; };
 		B10B2D6E2AEA7BC80026B6A3 /* about_us_en.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = about_us_en.txt; sourceTree = "<group>"; };
 		B10B2D702AEA7BC90026B6A3 /* about_us_hebrew.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = about_us_hebrew.txt; sourceTree = "<group>"; };
 		B10B2D792AEA84650026B6A3 /* about_us.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = about_us.pdf; sourceTree = "<group>"; };
@@ -239,9 +238,10 @@
 		B1A2695D2AE266A90034D5CF /* תנאי שימוש גולשים_ז.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "תנאי שימוש גולשים_ז.pdf"; sourceTree = "<group>"; };
 		B1A269612AE269250034D5CF /* Terms&Condition.docx */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Terms&Condition.docx"; sourceTree = "<group>"; };
 		B1A269632AE26A660034D5CF /* visitor_terms.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = visitor_terms.pdf; sourceTree = "<group>"; };
-		B766F5D5B79A1E7F8ACC3F98 /* Pods-Nazooza-NazoozaUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza-NazoozaUITests.release.xcconfig"; path = "Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests.release.xcconfig"; sourceTree = "<group>"; };
-		DB1825A51B0B513D88710C5F /* Pods-Nazooza.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza.release.xcconfig"; path = "Target Support Files/Pods-Nazooza/Pods-Nazooza.release.xcconfig"; sourceTree = "<group>"; };
-		F335C6EF18B0A153DC0237F0 /* Pods_Nazooza.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Nazooza.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C13FECCABF60A1A99BD9082D /* Pods_NazoozaTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NazoozaTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C189A68FD39E730595CFA906 /* Pods_Nazooza.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Nazooza.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED7664296A6D812BACD86373 /* Pods-Nazooza.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Nazooza.release.xcconfig"; path = "Target Support Files/Pods-Nazooza/Pods-Nazooza.release.xcconfig"; sourceTree = "<group>"; };
+		FC6478CA9037D1BD480691CD /* Pods-NazoozaTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NazoozaTests.release.xcconfig"; path = "Target Support Files/Pods-NazoozaTests/Pods-NazoozaTests.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -251,7 +251,7 @@
 			files = (
 				67AAC52E24D08CC80013999E /* SwiftyStoreKit in Frameworks */,
 				B10B2D6C2AEA1D9E0026B6A3 /* SideMenu in Frameworks */,
-				17CAC671D369EBFE2C0841AF /* Pods_Nazooza.framework in Frameworks */,
+				959CE4383EE748A9953763A0 /* Pods_Nazooza.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -259,7 +259,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				903199BC6BD1889B25751C3A /* Pods_NazoozaTests.framework in Frameworks */,
+				E6CF41BECA0D357921A20DFB /* Pods_NazoozaTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -267,7 +267,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1BE405DFA8CAB723C24F6AF7 /* Pods_Nazooza_NazoozaUITests.framework in Frameworks */,
+				01E771087B0FC6CD881CAC46 /* Pods_Nazooza_NazoozaUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -277,14 +277,24 @@
 		46A4F9026D7DBDADC7C385AE /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				1446A89CB5A9F1192AD5A90B /* Pods-Nazooza.debug.xcconfig */,
-				DB1825A51B0B513D88710C5F /* Pods-Nazooza.release.xcconfig */,
-				5637B2CBF9D3FFCB25883D91 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */,
-				B766F5D5B79A1E7F8ACC3F98 /* Pods-Nazooza-NazoozaUITests.release.xcconfig */,
-				3AEE35FFC4E5BB950C0AD937 /* Pods-NazoozaTests.debug.xcconfig */,
-				AE3CBCBF2FCCA21961E0FF6B /* Pods-NazoozaTests.release.xcconfig */,
+				23D887996CC29C8F53119021 /* Pods-Nazooza.debug.xcconfig */,
+				ED7664296A6D812BACD86373 /* Pods-Nazooza.release.xcconfig */,
+				237BFA88EF5DFE739307E687 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */,
+				1DDC706C341E55F0101B013D /* Pods-Nazooza-NazoozaUITests.release.xcconfig */,
+				A4D51D54C98A8F9E4118108D /* Pods-NazoozaTests.debug.xcconfig */,
+				FC6478CA9037D1BD480691CD /* Pods-NazoozaTests.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		56079F62F162349D692E7AC6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C189A68FD39E730595CFA906 /* Pods_Nazooza.framework */,
+				6D6BD4E1FD621EE29FA8F168 /* Pods_Nazooza_NazoozaUITests.framework */,
+				C13FECCABF60A1A99BD9082D /* Pods_NazoozaTests.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		670E7CF42448C5C9001586B6 = {
@@ -295,7 +305,7 @@
 				670E7D212448C5CC001586B6 /* NazoozaUITests */,
 				670E7CFE2448C5C9001586B6 /* Products */,
 				46A4F9026D7DBDADC7C385AE /* Pods */,
-				A3ED71E1588708B98C01AC7C /* Frameworks */,
+				56079F62F162349D692E7AC6 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -566,16 +576,6 @@
 			path = FilterViewController;
 			sourceTree = "<group>";
 		};
-		A3ED71E1588708B98C01AC7C /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				F335C6EF18B0A153DC0237F0 /* Pods_Nazooza.framework */,
-				42D8DA7CBFA882F499FDC29D /* Pods_Nazooza_NazoozaUITests.framework */,
-				61E52C962F857D2B0DF9F475 /* Pods_NazoozaTests.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -583,12 +583,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 670E7D272448C5CC001586B6 /* Build configuration list for PBXNativeTarget "Nazooza" */;
 			buildPhases = (
-				8E4973D06B436CEB4A29324E /* [CP] Check Pods Manifest.lock */,
+				0585575A7937F28240414A17 /* [CP] Check Pods Manifest.lock */,
 				670E7CF92448C5C9001586B6 /* Sources */,
 				670E7CFA2448C5C9001586B6 /* Frameworks */,
 				670E7CFB2448C5C9001586B6 /* Resources */,
 				67B9DB7A24DB1B5500A42237 /* FIrebase Crashlytics */,
-				6D114664A3DBCF574F0E7EE1 /* [CP] Embed Pods Frameworks */,
+				FF15FBFE75BB203C18DF8171 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -607,7 +607,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 670E7D2A2448C5CC001586B6 /* Build configuration list for PBXNativeTarget "NazoozaTests" */;
 			buildPhases = (
-				7438F6F5A0901B3BE2FD3162 /* [CP] Check Pods Manifest.lock */,
+				3F9EF6676E8DEA0CCF55E1DC /* [CP] Check Pods Manifest.lock */,
 				670E7D0F2448C5CB001586B6 /* Sources */,
 				670E7D102448C5CB001586B6 /* Frameworks */,
 				670E7D112448C5CB001586B6 /* Resources */,
@@ -626,11 +626,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 670E7D2D2448C5CC001586B6 /* Build configuration list for PBXNativeTarget "NazoozaUITests" */;
 			buildPhases = (
-				BFA6CB988F954719A1D7CD94 /* [CP] Check Pods Manifest.lock */,
+				0037B49C3A2DA880B9FDBB2F /* [CP] Check Pods Manifest.lock */,
 				670E7D1A2448C5CC001586B6 /* Sources */,
 				670E7D1B2448C5CC001586B6 /* Frameworks */,
 				670E7D1C2448C5CC001586B6 /* Resources */,
-				A886EF482293FA72762ED5BB /* [CP] Embed Pods Frameworks */,
+				290FAD8C7400ADD610A4650D /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -733,48 +733,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		67B9DB7A24DB1B5500A42237 /* FIrebase Crashlytics */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
-				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
-			);
-			name = "FIrebase Crashlytics";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${PODS_ROOT}/FirebaseCrashlytics/run\"\n";
-		};
-		6D114664A3DBCF574F0E7EE1 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		7438F6F5A0901B3BE2FD3162 /* [CP] Check Pods Manifest.lock */ = {
+		0037B49C3A2DA880B9FDBB2F /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -789,14 +748,14 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-NazoozaTests-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-Nazooza-NazoozaUITests-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		8E4973D06B436CEB4A29324E /* [CP] Check Pods Manifest.lock */ = {
+		0585575A7937F28240414A17 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -818,7 +777,7 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		A886EF482293FA72762ED5BB /* [CP] Embed Pods Frameworks */ = {
+		290FAD8C7400ADD610A4650D /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -826,20 +785,16 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Nazooza-NazoozaUITests/Pods-Nazooza-NazoozaUITests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		BFA6CB988F954719A1D7CD94 /* [CP] Check Pods Manifest.lock */ = {
+		3F9EF6676E8DEA0CCF55E1DC /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -854,11 +809,48 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Nazooza-NazoozaUITests-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-NazoozaTests-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		67B9DB7A24DB1B5500A42237 /* FIrebase Crashlytics */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "FIrebase Crashlytics";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${PODS_ROOT}/FirebaseCrashlytics/run\"\n";
+		};
+		FF15FBFE75BB203C18DF8171 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Nazooza/Pods-Nazooza-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -1024,7 +1016,7 @@
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -1085,7 +1077,7 @@
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -1135,7 +1127,7 @@
 		};
 		670E7D282448C5CC001586B6 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1446A89CB5A9F1192AD5A90B /* Pods-Nazooza.debug.xcconfig */;
+			baseConfigurationReference = 23D887996CC29C8F53119021 /* Pods-Nazooza.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
@@ -1154,12 +1146,14 @@
 				);
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = Nazooza/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Nazooza;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.3;
+				MARKETING_VERSION = 5.0;
 				ONLY_ACTIVE_ARCH = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = Travel.Nazooza.Deals;
 				PRODUCT_NAME = "NaZOOZa deals & hotels";
@@ -1171,7 +1165,7 @@
 		};
 		670E7D292448C5CC001586B6 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = DB1825A51B0B513D88710C5F /* Pods-Nazooza.release.xcconfig */;
+			baseConfigurationReference = ED7664296A6D812BACD86373 /* Pods-Nazooza.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
@@ -1184,12 +1178,14 @@
 				EXCLUDED_ARCHS = "";
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = Nazooza/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Nazooza;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.3;
+				MARKETING_VERSION = 5.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Travel.Nazooza.Deals;
 				PRODUCT_NAME = "NaZOOZa deals & hotels";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1200,7 +1196,7 @@
 		};
 		670E7D2B2448C5CC001586B6 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3AEE35FFC4E5BB950C0AD937 /* Pods-NazoozaTests.debug.xcconfig */;
+			baseConfigurationReference = A4D51D54C98A8F9E4118108D /* Pods-NazoozaTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -1222,7 +1218,7 @@
 		};
 		670E7D2C2448C5CC001586B6 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = AE3CBCBF2FCCA21961E0FF6B /* Pods-NazoozaTests.release.xcconfig */;
+			baseConfigurationReference = FC6478CA9037D1BD480691CD /* Pods-NazoozaTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -1244,7 +1240,7 @@
 		};
 		670E7D2E2448C5CC001586B6 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5637B2CBF9D3FFCB25883D91 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */;
+			baseConfigurationReference = 237BFA88EF5DFE739307E687 /* Pods-Nazooza-NazoozaUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 8L473S97BQ;
@@ -1264,7 +1260,7 @@
 		};
 		670E7D2F2448C5CC001586B6 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B766F5D5B79A1E7F8ACC3F98 /* Pods-Nazooza-NazoozaUITests.release.xcconfig */;
+			baseConfigurationReference = 1DDC706C341E55F0101B013D /* Pods-Nazooza-NazoozaUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 8L473S97BQ;
