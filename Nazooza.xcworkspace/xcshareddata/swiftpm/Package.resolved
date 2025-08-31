@@ -1,4 +1,5 @@
 {
+  "originHash" : "53e8e6239a9f87198bdb80c7d631bb747e1051e703faee1c19b6433c1623adcc",
   "pins" : [
     {
       "identity" : "sidemenu",
@@ -19,5 +20,5 @@
       }
     }
   ],
-  "version" : 2
+  "version" : 3
 }
